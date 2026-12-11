@@ -1,0 +1,16 @@
+# Render y artefactos pesados
+video/renders/
+video/test*.mp4
+video/.hyperframes/
+preview_*.png
+*.log
+
+# Dependencias
+node_modules/
+__pycache__/
+*.pyc
+
+# Sistema
+Thumbs.db
+.DS_Store
+desktop.ini

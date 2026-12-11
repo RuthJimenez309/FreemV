@@ -1,0 +1,739 @@
+1
+00:00:04,096 --> 00:00:08,060
+Buenos días a todos Bienvenidos a nuestra clase abierta
+
+2
+00:00:07,952 --> 00:00:11,115
+de hoy Soy Victoria Alfaro y junto a mi
+
+3
+00:00:11,007 --> 00:00:14,183
+compañera Yesy Herrera vamos a moderar esta charla tan
+
+4
+00:00:14,074 --> 00:00:17,179
+especial El tema que nos reúne es uno que
+
+5
+00:00:17,071 --> 00:00:20,883
+nos toca a todos la ciberseguridad Y para hablar
+
+6
+00:00:20,775 --> 00:00:23,808
+de eso tenemos invitados de lujo cuatro expertos que
+
+7
+00:00:23,700 --> 00:00:27,466
+trabajan todos los días defendiendo datos redes y personas
+
+8
+00:00:28,764 --> 00:00:31,698
+Antes de empezar un dato para pensar cada minuto
+
+9
+00:00:31,590 --> 00:00:35,535
+que pasamos conectados deja una huella digital La pregunta
+
+10
+00:00:35,426 --> 00:00:37,536
+no es si estamos en riesgo sino qué tan
+
+11
+00:00:37,428 --> 00:00:39,467
+preparados estamos para protegernos
+
+12
+00:00:43,484 --> 00:00:46,469
+Ellos son Ruth Jiménez especialista en seguridad de la
+
+13
+00:00:46,360 --> 00:00:50,595
+información Enma Escobar experta en análisis de amenazas José
+
+14
+00:00:50,486 --> 00:00:55,109
+Herrera ingeniero en ciberseguridad ofensiva y María Yanez consultora
+
+15
+00:00:55,000 --> 00:00:58,525
+en protección de datos Un aplauso para ellos
+
+16
+00:00:59,849 --> 00:01:04,548
+Gracias Victoria Y prepárense porque en los próximos minutos
+
+17
+00:01:04,452 --> 00:01:06,880
+vamos a entender por qué la ciberseguridad ya no
+
+18
+00:01:06,773 --> 00:01:09,165
+es solo un tema de técnicos es parte de
+
+19
+00:01:09,093 --> 00:01:12,724
+nuestra vida diaria Vamos a ver qué amenazas existen
+
+20
+00:01:12,627 --> 00:01:15,793
+hoy cómo nos afectan y sobre todo qué podemos
+
+21
+00:01:15,673 --> 00:01:17,078
+hacer para protegernos
+
+22
+00:01:18,445 --> 00:01:21,589
+Además al final responderemos las dudas más comunes del
+
+23
+00:01:21,505 --> 00:01:25,280
+aula así que tomen nota Vamos a ver también
+
+24
+00:01:25,160 --> 00:01:28,222
+casos reales y recomendaciones que puedes aplicar hoy mismo
+
+25
+00:01:28,376 --> 00:01:30,199
+sin necesidad de ser un experto
+
+26
+00:01:34,269 --> 00:01:38,363
+Gracias chicas Empecemos por lo básico qué es la
+
+27
+00:01:38,243 --> 00:01:42,747
+ciberseguridad Es el conjunto de prácticas herramientas y decisiones
+
+28
+00:01:42,639 --> 00:01:45,293
+que tomamos para proteger la información y los sistemas
+
+29
+00:01:45,173 --> 00:01:48,668
+que usamos todos los días Piensen en su celular
+
+30
+00:01:48,644 --> 00:01:51,851
+su correo sus redes sociales incluso la computadora del
+
+31
+00:01:51,731 --> 00:01:56,103
+aula Todo eso guarda datos fotos mensajes contraseñas
+
+32
+00:01:56,054 --> 00:01:58,072
+información de la escuela o del trabajo
+
+33
+00:01:59,489 --> 00:02:03,830
+La ciberseguridad busca tres cosas Primero que la información
+
+34
+00:02:03,710 --> 00:02:07,679
+esté disponible cuando la necesitamos Segundo que solo la
+
+35
+00:02:07,559 --> 00:02:11,565
+vean las personas autorizadas Y tercero que nadie pueda
+
+36
+00:02:11,445 --> 00:02:15,294
+modificarla sin permiso A eso los expertos lo llaman
+
+37
+00:02:15,174 --> 00:02:19,527
+disponibilidad confidencialidad e integridad Tres palabras que
+
+38
+00:02:19,408 --> 00:02:21,560
+van a escuchar mucho de ahora en adelante
+
+39
+00:02:22,957 --> 00:02:26,730
+Y por qué debería importarnos Porque hoy dependemos de
+
+40
+00:02:26,611 --> 00:02:31,094
+la tecnología para estudiar trabajar pagar y comunicarnos Un
+
+41
+00:02:30,974 --> 00:02:34,448
+solo descuido puede exponer nuestra identidad nuestro dinero o
+
+42
+00:02:34,328 --> 00:02:38,283
+la información de toda una institución La ciberseguridad no
+
+43
+00:02:38,163 --> 00:02:40,819
+es un lujo de empresas grandes es una necesidad
+
+44
+00:02:40,699 --> 00:02:41,757
+de todos los días
+
+45
+00:02:45,909 --> 00:02:49,660
+Exacto Ruth Y la amenaza más común hoy en
+
+46
+00:02:49,612 --> 00:02:53,186
+día tiene nombre phishing o su traducción pesca de
+
+47
+00:02:53,173 --> 00:02:56,926
+datos Funciona así alguien se hace pasar por una
+
+48
+00:02:56,878 --> 00:02:59,201
+persona o una empresa de confianza para que tú
+
+49
+00:02:59,105 --> 00:03:02,322
+mismo le entregues tus datos Un correo que dice
+
+50
+00:03:02,261 --> 00:03:05,098
+que tu cuenta será bloqueada un mensaje de WhatsApp
+
+51
+00:03:05,037 --> 00:03:07,372
+con un premio una página idéntica a la de
+
+52
+00:03:07,324 --> 00:03:07,909
+tu banco
+
+53
+00:03:09,305 --> 00:03:12,628
+Las cifras son alarmantes se envían miles de millones
+
+54
+00:03:12,543 --> 00:03:15,247
+de correos de phishing cada año y una gran
+
+55
+00:03:15,139 --> 00:03:17,890
+parte de los ataques exitosos empiezan con un simple
+
+56
+00:03:17,842 --> 00:03:21,569
+clic Los atacantes ya no necesitan romper un sistema
+
+57
+00:03:21,448 --> 00:03:23,974
+a la fuerza les basta con convencer a una
+
+58
+00:03:23,925 --> 00:03:27,248
+persona Por eso decimos que el eslabón más débil
+
+59
+00:03:27,187 --> 00:03:28,367
+casi siempre es humano
+
+60
+00:03:29,773 --> 00:03:34,109
+Cómo reconocerlo Desconfía de la urgencia actúa ahora
+
+61
+00:03:34,025 --> 00:03:37,862
+o pierdes tu cuenta Revisa la dirección del remitente
+
+62
+00:03:38,004 --> 00:03:41,151
+no solo el nombre que aparece Pasa el cursor
+
+63
+00:03:41,054 --> 00:03:44,499
+sobre los enlaces antes de hacer clic Y nunca
+
+64
+00:03:44,641 --> 00:03:48,204
+nunca entregues contraseñas ni códigos de verificación por mensaje
+
+65
+00:03:48,966 --> 00:03:51,350
+Ningún banco ni ninguna empresa seria te los va
+
+66
+00:03:51,230 --> 00:03:52,160
+a pedir por chat
+
+67
+00:03:56,229 --> 00:03:58,345
+Y si el phishing es la puerta de entrada
+
+68
+00:03:58,477 --> 00:04:01,962
+el ransomware es la bomba que explota dentro El
+
+69
+00:04:01,854 --> 00:04:04,210
+ransomware es un tipo de malware que cifra tus
+
+70
+00:04:04,102 --> 00:04:08,334
+archivos y te pide un rescate para devolverlos Imaginen
+
+71
+00:04:08,226 --> 00:04:11,195
+llegar a clase y encontrar todos los trabajos bloqueados
+
+72
+00:04:11,087 --> 00:04:13,972
+con un mensaje paga o los pierdes para siempre
+
+73
+00:04:15,281 --> 00:04:19,993
+Esto no es ciencia ficción Hospitales escuelas bancos
+
+74
+00:04:19,885 --> 00:04:22,685
+y empresas han tenido que detener sus operaciones por
+
+75
+00:04:22,578 --> 00:04:26,665
+ataques de ransomware En algunos casos pagaron millones y
+
+76
+00:04:26,557 --> 00:04:30,067
+aun así no recuperaron sus datos Y cada vez
+
+77
+00:04:29,959 --> 00:04:32,639
+es más común que los atacantes también amenacen con
+
+78
+00:04:32,532 --> 00:04:34,287
+publicar la información robada
+
+79
+00:04:35,605 --> 00:04:38,383
+La buena noticia es que hay defensas muy concretas
+
+80
+00:04:38,515 --> 00:04:42,484
+mantener el sistema actualizado usar antivirus hacer copias de
+
+81
+00:04:42,376 --> 00:04:44,877
+seguridad en un disco externo o en la nube
+
+82
+00:04:45,021 --> 00:04:49,097
+y no abrir archivos adjuntos sospechosos Una copia de
+
+83
+00:04:48,989 --> 00:04:51,623
+seguridad bien hecha es la mejor póliza de seguro
+
+84
+00:04:51,514 --> 00:04:55,603
+digital que existe Si te atacan no pierdes todo
+
+85
+00:04:55,735 --> 00:04:57,467
+restauras y sigues adelante
+
+86
+00:05:01,486 --> 00:05:04,841
+Y hablemos de las contraseñas porque ahí cometemos errores
+
+87
+00:05:04,732 --> 00:05:08,422
+todos los días Uno dos tres cuatro cinco seis
+
+88
+00:05:08,398 --> 00:05:11,296
+la palabra contraseña tu fecha de nacimiento o el
+
+89
+00:05:11,188 --> 00:05:13,808
+nombre de tu mascota son las más usadas y
+
+90
+00:05:13,701 --> 00:05:17,380
+las más fáciles de adivinar Un atacante puede probar
+
+91
+00:05:17,271 --> 00:05:19,351
+millones de combinaciones por segundo
+
+92
+00:05:20,658 --> 00:05:25,607
+Qué funciona Una contraseña larga con mayúsculas minúsculas
+
+93
+00:05:25,595 --> 00:05:29,043
+números y símbolos distinta para cada cuenta y mejor
+
+94
+00:05:28,935 --> 00:05:31,602
+aún un gestor de contraseñas que las recuerde por
+
+95
+00:05:31,494 --> 00:05:35,362
+ti Y activen la verificación en dos pasos aunque
+
+96
+00:05:35,255 --> 00:05:38,138
+alguien robe tu contraseña sin el segundo código no
+
+97
+00:05:38,030 --> 00:05:42,620
+podrá entrar Ese pequeño paso extra detiene muchísimos ataques
+
+98
+00:05:43,958 --> 00:05:47,045
+También está la ingeniería social el atacante no hackea
+
+99
+00:05:46,938 --> 00:05:50,721
+la computadora hackea a la persona Te llama te
+
+100
+00:05:50,613 --> 00:05:53,364
+escribe se hace pasar por soporte técnico o por
+
+101
+00:05:53,257 --> 00:05:56,584
+un familiar con problemas La regla de oro es
+
+102
+00:05:56,477 --> 00:05:59,348
+simple verifica siempre por otro canal antes de dar
+
+103
+00:05:59,240 --> 00:06:02,725
+información o dinero Si te llaman de tu banco
+
+104
+00:06:02,712 --> 00:06:04,743
+cuelga y marca tú el número oficial
+
+105
+00:06:08,781 --> 00:06:12,858
+Para que dimensionen el problema algunos datos Cada día
+
+106
+00:06:12,738 --> 00:06:15,239
+se detectan cientos de miles de nuevas muestras de
+
+107
+00:06:15,119 --> 00:06:18,631
+malware El costo global del cibercrimen se mide en
+
+108
+00:06:18,511 --> 00:06:21,950
+billones de dólares al año Y algo muy importante
+
+109
+00:06:22,107 --> 00:06:25,330
+las pequeñas y medianas empresas y las instituciones educativas
+
+110
+00:06:25,211 --> 00:06:28,663
+son objetivos frecuentes precisamente porque creen que a ellas
+
+111
+00:06:28,543 --> 00:06:29,541
+no les va a pasar
+
+112
+00:06:30,929 --> 00:06:33,874
+En América Latina los ataques más reportados son el
+
+113
+00:06:33,754 --> 00:06:36,182
+phishing el fraude en línea y el robo de
+
+114
+00:06:36,062 --> 00:06:40,220
+cuentas Y los jóvenes somos un blanco especial pasamos
+
+115
+00:06:40,100 --> 00:06:42,997
+muchas horas conectados y compartimos más información de la
+
+116
+00:06:42,877 --> 00:06:47,060
+que creemos Cada foto cada ubicación cada dato personal
+
+117
+00:06:46,976 --> 00:06:49,416
+es una pieza de un rompecabezas que alguien podría
+
+118
+00:06:49,296 --> 00:06:49,753
+armar
+
+119
+00:06:51,157 --> 00:06:54,762
+Pero no todo es negativo La misma tecnología que
+
+120
+00:06:54,654 --> 00:06:58,428
+usan los atacantes también nos protege la autenticación biométrica
+
+121
+00:06:58,416 --> 00:07:01,746
+el cifrado de extremo a extremo la inteligencia artificial
+
+122
+00:07:01,626 --> 00:07:05,820
+que detecta comportamientos extraños La diferencia está en cómo
+
+123
+00:07:05,701 --> 00:07:08,922
+la usamos La seguridad no es enemiga de la
+
+124
+00:07:08,802 --> 00:07:11,145
+comodidad puede y debe convivir con ella
+
+125
+00:07:12,561 --> 00:07:15,327
+Y no piensen que exagero los intentos de ataque
+
+126
+00:07:15,207 --> 00:07:17,744
+se cuentan por millones cada día y muchos ni
+
+127
+00:07:17,624 --> 00:07:22,205
+siquiera son sofisticados Un correo mal escrito una contraseña
+
+128
+00:07:22,085 --> 00:07:25,019
+débil o un programa sin actualizar pueden ser suficientes
+
+129
+00:07:24,899 --> 00:07:28,362
+para abrir una brecha La mayoría de los incidentes
+
+130
+00:07:28,242 --> 00:07:30,587
+se evita con medidas sencillas y constantes
+
+131
+00:07:34,697 --> 00:07:38,181
+Vamos a lo práctico Cinco hábitos que pueden cambiar
+
+132
+00:07:38,133 --> 00:07:39,446
+tu seguridad hoy mismo
+
+133
+00:07:40,861 --> 00:07:45,521
+Uno actualiza todo Sistema operativo aplicaciones
+
+134
+00:07:45,413 --> 00:07:49,244
+y navegador Las actualizaciones cierran las puertas que los
+
+135
+00:07:49,136 --> 00:07:53,508
+atacantes usan Dos usa contraseñas únicas y largas
+
+136
+00:07:53,580 --> 00:07:55,454
+con verificación en dos pasos
+
+137
+00:07:56,770 --> 00:07:59,856
+Tres desconfía de los enlaces y archivos que llegan
+
+138
+00:07:59,749 --> 00:08:03,939
+por sorpresa incluso si vienen de un conocido Cuatro
+
+139
+00:08:03,963 --> 00:08:06,701
+haz copias de seguridad con regularidad y prueba que
+
+140
+00:08:06,593 --> 00:08:10,737
+se puedan restaurar Y cinco piensa antes de compartir
+
+141
+00:08:10,773 --> 00:08:13,607
+porque tu información personal también es un activo
+
+142
+00:08:14,933 --> 00:08:17,433
+Y un sexto hábito de oro si algo parece
+
+143
+00:08:17,312 --> 00:08:20,461
+demasiado bueno para ser verdad probablemente es una trampa
+
+144
+00:08:21,276 --> 00:08:24,185
+Nadie te regala un celular por responder una encuesta
+
+145
+00:08:25,013 --> 00:08:27,837
+Ante la duda detente verifica y consulta con alguien
+
+146
+00:08:27,717 --> 00:08:28,462
+de confianza
+
+147
+00:08:32,604 --> 00:08:35,908
+Profe tengo una pregunta muy común entre mis compañeros
+
+148
+00:08:36,014 --> 00:08:38,521
+usar la misma contraseña en varias cuentas es tan
+
+149
+00:08:38,425 --> 00:08:39,519
+grave como dicen
+
+150
+00:08:40,858 --> 00:08:44,821
+Sí Yesy y mucho Si una página sufre una
+
+151
+00:08:44,713 --> 00:08:48,101
+filtración los atacantes prueban esa misma contraseña en tu
+
+152
+00:08:47,993 --> 00:08:51,705
+correo tus redes y hasta tu banco Eso se
+
+153
+00:08:51,597 --> 00:08:56,102
+llama credential stuffing Una contraseña reutilizada es una llave
+
+154
+00:08:55,994 --> 00:09:00,042
+maestra para todas tus puertas Por eso insistimos tanto
+
+155
+00:08:59,935 --> 00:09:01,532
+en contraseñas distintas
+
+156
+00:09:02,861 --> 00:09:04,986
+Y qué hacemos si ya caímos en un fraude
+
+157
+00:09:04,901 --> 00:09:06,179
+o nos robaron la cuenta
+
+158
+00:09:07,585 --> 00:09:10,554
+Primero no entres en pánico y no pagues nada
+
+159
+00:09:11,262 --> 00:09:14,772
+Cambia las contraseñas desde un dispositivo seguro activa la
+
+160
+00:09:14,664 --> 00:09:17,549
+verificación en dos pasos avisa al banco o a
+
+161
+00:09:17,441 --> 00:09:21,312
+la plataforma y reporta el incidente Cuanto más rápido
+
+162
+00:09:21,203 --> 00:09:25,747
+actúes menos daño sufres Y guarda evidencia capturas
+
+163
+00:09:25,639 --> 00:09:29,617
+de pantalla y mensajes Eso ayuda muchísimo a recuperar
+
+164
+00:09:29,509 --> 00:09:30,147
+la cuenta
+
+165
+00:09:31,461 --> 00:09:34,801
+Última pregunta es seguro conectarse a un wifi público
+
+166
+00:09:34,943 --> 00:09:37,357
+como el del centro comercial o el del aeropuerto
+
+167
+00:09:38,753 --> 00:09:42,516
+Con cuidado Las redes abiertas pueden ser espiadas o
+
+168
+00:09:42,408 --> 00:09:46,773
+falsificadas Evita entrar a tu banco o escribir contraseñas
+
+169
+00:09:46,665 --> 00:09:50,200
+en ellas Si no tienes otra opción usa una
+
+170
+00:09:50,093 --> 00:09:53,857
+red privada virtual una VPN de confianza y mantén
+
+171
+00:09:53,748 --> 00:09:55,576
+tus aplicaciones actualizadas
+
+172
+00:09:59,593 --> 00:10:02,464
+Para cerrar la ciberseguridad no es un producto que
+
+173
+00:10:02,344 --> 00:10:04,397
+se compra una vez es un hábito que se
+
+174
+00:10:04,277 --> 00:10:08,108
+practica todos los días No necesitas ser experto para
+
+175
+00:10:07,988 --> 00:10:11,723
+protegerte necesitas ser cuidadoso curioso y desconfiado con lo
+
+176
+00:10:11,604 --> 00:10:15,447
+que no esperas Y recuerda proteger tus datos es
+
+177
+00:10:15,327 --> 00:10:16,444
+proteger tu futuro
+
+178
+00:10:17,852 --> 00:10:22,261
+Gracias Ruth Enma José y María Gracias
+
+179
+00:10:22,317 --> 00:10:27,152
+Yesy Y gracias a ustedes por acompañarnos Recuerden
+
+180
+00:10:27,291 --> 00:10:30,087
+en el mundo digital la mejor defensa empieza por
+
+181
+00:10:29,979 --> 00:10:33,057
+uno mismo Si te llevas una sola idea de
+
+182
+00:10:32,949 --> 00:10:36,475
+esta clase que sea esta verifica antes de confiar
+
+183
+00:10:37,793 --> 00:10:41,348
+Comparte este video con alguien que lo necesite Nos
+
+184
+00:10:41,240 --> 00:10:42,763
+vemos en la próxima clase
+
+185
+00:10:44,171 --> 00:10:45,677
+Cuídate y navega seguro
