@@ -55,6 +55,7 @@ video/
   index.html           Composición principal
   timeline.json        Tiempos reales de escenas, líneas y subtítulos
   captions.srt         Subtítulos exportados
+  ciberseguridad.mp4   Video final (1080p, listo para descargar)
   assets/              Fondos y retratos incrustados en el HTML
   audio/               Voces, palabras y mezcla final
 ```
@@ -76,14 +77,32 @@ npx --yes hyperframes@latest check
 npx --yes hyperframes@latest render . -o renders/ciberseguridad_1080p.mp4 -f 24 -q looks
 ```
 
+> En equipos con poca RAM (8 GB o menos) el render completo puede agotar el
+> tiempo de captura del navegador. En ese caso conviene renderizar por tramos y
+> unirlos sin recodificar:
+>
+> ```bash
+> npx --yes hyperframes@latest render . -o renders/part1.mp4 --start 0   --end 240 -f 24 -q looks --protocol-timeout 600000
+> npx --yes hyperframes@latest render . -o renders/part2.mp4 --start 240 --end 480 -f 24 -q looks --protocol-timeout 600000
+> npx --yes hyperframes@latest render . -o renders/part3.mp4 --start 480 --end 658.556 -f 24 -q looks --protocol-timeout 600000
+>
+> printf "file 'part1.mp4'\nfile 'part2.mp4'\nfile 'part3.mp4'\n" > renders/concat.txt
+> ffmpeg -f concat -safe 0 -i renders/concat.txt -c copy -movflags +faststart renders/ciberseguridad_1080p.mp4
+> ```
+
 > Las voces se generan con la API de `edge-tts`. Los retratos y fondos son SVG
 > creados por los scripts, de modo que el proyecto no depende de bancos de
 > imágenes ni de modelos generativos.
 
 ## Ver el video
 
-El MP4 final se publica como *release* del repositorio:
-**[Descargar el video](https://github.com/RuthJimenez309/FreemV/releases/latest)**
+**[Descargar el video (MP4, 1080p)](video/ciberseguridad.mp4)** — también puedes
+verlo directamente en el repositorio:
+[`video/ciberseguridad.mp4`](video/ciberseguridad.mp4).
+
+El archivo final ocupa unos 53 MB y dura 10:58.6. La copia maestra a máxima
+calidad (CRF 16) se conserva fuera del repositorio en
+`video/renders/ciberseguridad_1080p.mp4`.
 
 ## Créditos
 
