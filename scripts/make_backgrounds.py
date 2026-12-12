@@ -33,8 +33,8 @@ def classroom(sky1, sky2, wall1, wall2, floor, sun_y, sun_color, warm=False):
   <!-- pizarra -->
   <rect x="760" y="150" width="1010" height="470" rx="26" fill="url(#board)" stroke="#a8845e" stroke-width="18"/>
   <rect x="786" y="176" width="958" height="418" rx="14" fill="none" stroke="{CHALK}" stroke-width="4" opacity="0.25"/>
-  <text x="1265" y="330" font-family="Verdana, sans-serif" font-weight="700" font-size="86" letter-spacing="8" fill="{CHALK}" text-anchor="middle" opacity="0.92">CIBERSEGURIDAD</text>
-  <text x="1265" y="392" font-family="Verdana, sans-serif" font-size="30" letter-spacing="10" fill="{CHALK}" text-anchor="middle" opacity="0.55">PROTEGE TU MUNDO DIGITAL</text>
+  <text x="1265" y="330" font-family="Verdana, sans-serif" font-weight="700" font-size="80" letter-spacing="6" fill="{CHALK}" text-anchor="middle" opacity="0.92">CONTENIDOS</text>
+  <text x="1265" y="392" font-family="Verdana, sans-serif" font-size="27" letter-spacing="8" fill="{CHALK}" text-anchor="middle" opacity="0.55">SABER · HACER · SER · SENTIR</text>
   <!-- dibujos de tiza -->
   <g fill="none" stroke="{CHALK}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.8">
     <path d="M880 470 l0 -28 a34 34 0 0 1 68 0 l0 28"/>

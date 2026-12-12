@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Genera las voces de los 6 personajes con edge-tts y arma la linea de tiempo.
-Ajusta el ritmo automaticamente para que el video dure ~11 minutos."""
+"""Genera las voces de los personajes con edge-tts y arma la linea de tiempo.
+Ajusta el ritmo automaticamente para que el video dure ~12 minutos."""
 import asyncio, json, pathlib
 import edge_tts
 from mutagen.mp3 import MP3
@@ -11,11 +11,11 @@ AUDIO.mkdir(parents=True, exist_ok=True)
 GUION = json.loads((ROOT / "guion" / "guion.json").read_text(encoding="utf-8"))
 
 VOICE_TODOS = "es-MX-DaliaNeural"
-TARGET = 660.0
-INTRO = 4.0
-SCENE_GAP = 3.2
-LINE_GAP = 0.5
-OUTRO = 9.0
+TARGET = 720.0
+INTRO = 16.0
+SCENE_GAP = 4.5
+LINE_GAP = 0.9
+OUTRO = 10.0
 
 
 def pct(r):
@@ -23,7 +23,7 @@ def pct(r):
 
 
 async def synth(text, voice, rate, mp3_path):
-    comm = edge_tts.Communicate(text, voice, rate=rate)
+    comm = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
     words = []
     with open(mp3_path, "wb") as f:
         async for chunk in comm.stream():
@@ -95,7 +95,7 @@ async def main():
     dur_total = s0
     if abs(s0 - needed) > 2:
         delta = max(min((s0 - needed) / s0 * 100, 6), -6)  # pp: + acelera
-        rates = {k: min(max(v + delta, -20), 20) for k, v in r0.items()}
+        rates = {k: min(max(v + delta, -35), 20) for k, v in r0.items()}
         print(f"Pasada 2 (delta {delta:+.2f} pp)", flush=True)
         d1 = await generate_all(rates)
         s1 = sum(d1.values())
@@ -104,7 +104,7 @@ async def main():
         if abs(s1 - needed) > 1.5:
             slope = (s1 - s0) / delta if abs(delta) > 1e-6 else -6
             step = max(min((needed - s1) / slope, 6), -6)
-            rates = {k: min(max(v + step, -20), 20) for k, v in rates.items()}
+            rates = {k: min(max(v + step, -35), 20) for k, v in rates.items()}
             print(f"Pasada 3 (paso {step:+.2f} pp)", flush=True)
             d2 = await generate_all(rates)
             dur_total = sum(d2.values())
@@ -139,7 +139,24 @@ async def main():
     t += OUTRO
     timeline["duracion"] = round(t, 3)
     (ROOT / "video" / "timeline.json").write_text(json.dumps(timeline, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"TOTAL: {t:.1f}s ({t/60:.2f} min)")
+
+    # exporta SRT con los mismos tiempos de los subtitulos
+    def ts(sec):
+        h = int(sec // 3600); m = int(sec % 3600 // 60); s = int(sec % 60)
+        ms = int(round((sec - int(sec)) * 1000))
+        return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+
+    flat = [c for sc in timeline["escenas"] for line in sc["lineas"] for c in line["captions"]]
+    srt, n = [], 0
+    for i, c in enumerate(flat):
+        end = c["end"]
+        if i + 1 < len(flat):
+            end = min(end, flat[i + 1]["start"] - 0.02)
+        end = max(c["start"] + 0.10, end)
+        n += 1
+        srt.append(f"{n}\n{ts(c['start'])} --> {ts(end)}\n{c['text']}\n")
+    (ROOT / "video" / "captions.srt").write_text("\n".join(srt), encoding="utf-8")
+    print(f"TOTAL: {t:.1f}s ({t/60:.2f} min) · {n} subtitulos")
 
 
 if __name__ == "__main__":

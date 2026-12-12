@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Mezcla las 35 voces y la musica de fondo en un solo MP3.
+"""Mezcla las 41 voces y la musica de fondo en un solo MP3.
 
 Un unico audio en la composicion evita decenas de pistas y hace el render
 mas rapido y fiable.
@@ -16,7 +16,7 @@ lines = [l for sc in TL["escenas"] for l in sc["lineas"]]
 cmd = [FFMPEG, "-y"]
 for line in lines:
     cmd += ["-i", str(VIDEO / line["audio"])]
-cmd += ["-i", str(AUDIO / "bed.mp3")]
+cmd += ["-stream_loop", "-1", "-i", str(AUDIO / "bed.mp3")]
 
 parts = []
 for i, line in enumerate(lines):

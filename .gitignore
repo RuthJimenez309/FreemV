@@ -5,6 +5,9 @@ video/.hyperframes/
 preview_*.png
 *.log
 
+# Fotos originales de los participantes (privacidad); las caricaturas sí se publican
+personajes/fotos/
+
 # Dependencias
 node_modules/
 __pycache__/

@@ -1,91 +1,181 @@
 {
- "duracion": 658.556,
- "intro": 4.0,
+ "duracion": 720.38,
+ "intro": 16.0,
  "escenas": [
   {
    "id": "s1",
-   "titulo": "Bienvenida",
+   "titulo": "Apertura: ¿Tiene cinco minutos?",
    "fondo": "aula",
    "puntos": [
-    "Clase abierta",
-    "Tema: ciberseguridad",
-    "4 expertos invitados"
+    "Vishing: llamada fraudulenta",
+    "Urgencia artificial",
+    "Miedo y presión"
    ],
-   "start": 4.0,
-   "end": 43.388,
+   "start": 16.0,
+   "end": 119.524,
    "lineas": [
     {
      "id": "s1-1",
-     "quien": "victoria",
-     "texto": "¡Buenos días a todos! Bienvenidos a nuestra clase abierta de hoy. Soy Victoria Alfaro y, junto a mi compañera Yesy Herrera, vamos a moderar esta charla tan especial. El tema que nos reúne es uno que nos toca a todos: la ciberseguridad. Y para hablar de eso tenemos invitados de lujo: cuatro expertos que trabajan todos los días defendiendo datos, redes y personas.",
+     "quien": "voz",
+     "texto": "Le habla el equipo de seguridad de su banco. Están retirando todo su dinero. Díctenos el código que le acabamos de enviar. Tiene cinco minutos.",
      "audio": "audio/s1-1.mp3",
-     "start": 4.0,
-     "duration": 24.168,
+     "start": 16.0,
+     "duration": 16.968,
      "captions": [
       {
-       "start": 4.096,
-       "end": 8.06,
-       "text": "Buenos días a todos Bienvenidos a nuestra clase abierta"
+       "start": 16.112,
+       "end": 19.614,
+       "text": "Le habla el equipo de seguridad de su banco"
       },
       {
-       "start": 7.952,
-       "end": 11.115,
-       "text": "de hoy Soy Victoria Alfaro y junto a mi"
+       "start": 20.786,
+       "end": 25.802,
+       "text": "Están retirando todo su dinero Díctenos"
       },
       {
-       "start": 11.007,
-       "end": 14.183,
-       "text": "compañera Yesy Herrera vamos a moderar esta charla tan"
+       "start": 25.701,
+       "end": 30.324,
+       "text": "el código que le acabamos de enviar Tiene"
       },
       {
-       "start": 14.074,
-       "end": 17.179,
-       "text": "especial El tema que nos reúne es uno que"
-      },
-      {
-       "start": 17.071,
-       "end": 20.883,
-       "text": "nos toca a todos la ciberseguridad Y para hablar"
-      },
-      {
-       "start": 20.775,
-       "end": 23.808,
-       "text": "de eso tenemos invitados de lujo cuatro expertos que"
-      },
-      {
-       "start": 23.7,
-       "end": 27.466,
-       "text": "trabajan todos los días defendiendo datos redes y personas"
+       "start": 30.223,
+       "end": 31.795,
+       "text": "cinco minutos"
       }
      ]
     },
     {
      "id": "s1-2",
      "quien": "victoria",
-     "texto": "Antes de empezar, un dato para pensar: cada minuto que pasamos conectados deja una huella digital. La pregunta no es si estamos en riesgo, sino qué tan preparados estamos para protegernos.",
+     "texto": "Levante la mano quien, con ese susto, habría dictado el código. No se preocupen, no tomamos nombres.",
      "audio": "audio/s1-2.mp3",
-     "start": 28.668,
-     "duration": 11.52,
+     "start": 33.868,
+     "duration": 11.064,
      "captions": [
       {
-       "start": 28.764,
-       "end": 31.698,
-       "text": "Antes de empezar un dato para pensar cada minuto"
+       "start": 33.985,
+       "end": 38.688,
+       "text": "Levante la mano quien con ese susto habría dictado"
       },
       {
-       "start": 31.59,
-       "end": 35.535,
-       "text": "que pasamos conectados deja una huella digital La pregunta"
+       "start": 38.585,
+       "end": 43.155,
+       "text": "el código No se preocupen no tomamos"
       },
       {
-       "start": 35.426,
-       "end": 37.536,
-       "text": "no es si estamos en riesgo sino qué tan"
+       "start": 43.051,
+       "end": 43.888,
+       "text": "nombres"
+      }
+     ]
+    },
+    {
+     "id": "s1-3",
+     "quien": "ruth",
+     "texto": "Yo lo confieso: con eso de «todo su dinero» ya estaba buscando el mensaje.",
+     "audio": "audio/s1-3.mp3",
+     "start": 45.832,
+     "duration": 6.336,
+     "captions": [
+      {
+       "start": 45.946,
+       "end": 48.983,
+       "text": "Yo lo confieso con eso de todo su dinero"
       },
       {
-       "start": 37.428,
-       "end": 39.467,
-       "text": "preparados estamos para protegernos"
+       "start": 48.975,
+       "end": 51.05,
+       "text": "ya estaba buscando el mensaje"
+      }
+     ]
+    },
+    {
+     "id": "s1-4",
+     "quien": "victoria",
+     "texto": "Gracias por la honestidad, Ruth. Seguramente alguien sabía que era una estafa y aun así dudó. Entonces, ¿qué tendría que aprender un estudiante para no caer? ¿Solo una definición? Bienvenidos al foro «Los tipos de contenidos de aprendizaje». Soy Victoria Alfaro, moderadora. Hoy cuatro expositores y nuestra docente invitada, Ruth Jiménez, nos van a rescatar de esa llamada. Empezamos por lo primero: saber qué está pasando.",
+     "audio": "audio/s1-4.mp3",
+     "start": 53.068,
+     "duration": 42.072,
+     "captions": [
+      {
+       "start": 53.185,
+       "end": 57.921,
+       "text": "Gracias por la honestidad Ruth Seguramente"
+      },
+      {
+       "start": 57.818,
+       "end": 61.138,
+       "text": "alguien sabía que era una estafa y aun así"
+      },
+      {
+       "start": 61.035,
+       "end": 65.471,
+       "text": "dudó Entonces qué tendría que aprender"
+      },
+      {
+       "start": 65.368,
+       "end": 70.455,
+       "text": "un estudiante para no caer Solo una definición"
+      },
+      {
+       "start": 71.485,
+       "end": 76.271,
+       "text": "Bienvenidos al foro Los tipos de contenidos de aprendizaje"
+      },
+      {
+       "start": 77.301,
+       "end": 81.738,
+       "text": "Soy Victoria Alfaro moderadora Hoy"
+      },
+      {
+       "start": 81.635,
+       "end": 86.105,
+       "text": "cuatro expositores y nuestra docente invitada Ruth Jiménez"
+      },
+      {
+       "start": 86.351,
+       "end": 90.971,
+       "text": "nos van a rescatar de esa llamada Empezamos"
+      },
+      {
+       "start": 90.868,
+       "end": 94.105,
+       "text": "por lo primero saber qué está pasando"
+      }
+     ]
+    },
+    {
+     "id": "s1-5",
+     "quien": "ruth",
+     "texto": "Y quiero aclarar por qué traje esta llamada al aula. En ciberseguridad no basta con saber: hay que saber hacer, querer hacerlo bien y aprender a manejar el miedo. Esos son los cuatro tipos de contenidos que vamos a poner en juego.",
+     "audio": "audio/s1-5.mp3",
+     "start": 96.04,
+     "duration": 18.984,
+     "captions": [
+      {
+       "start": 96.154,
+       "end": 99.351,
+       "text": "Y quiero aclarar por qué traje esta llamada al"
+      },
+      {
+       "start": 99.231,
+       "end": 104.125,
+       "text": "aula En ciberseguridad no basta con saber hay"
+      },
+      {
+       "start": 104.037,
+       "end": 107.282,
+       "text": "que saber hacer querer hacerlo bien y aprender a"
+      },
+      {
+       "start": 107.162,
+       "end": 111.497,
+       "text": "manejar el miedo Esos son los cuatro tipos de"
+      },
+      {
+       "start": 111.377,
+       "end": 113.932,
+       "text": "contenidos que vamos a poner en juego"
       }
      ]
     }
@@ -93,114 +183,218 @@
   },
   {
    "id": "s2",
-   "titulo": "El panel de expertos",
-   "fondo": "panel",
+   "titulo": "Ronda 1 · Saber qué",
+   "fondo": "abstract",
    "puntos": [
-    "Ruth Jiménez",
-    "Enma Escobar",
-    "José Herrera",
-    "María Yanez"
+    "Hechos: se memorizan",
+    "Conceptos: se comprenden",
+    "Principios: sostienen la disciplina"
    ],
-   "start": 43.388,
-   "end": 94.172,
+   "start": 119.524,
+   "end": 252.676,
    "lineas": [
     {
      "id": "s2-1",
      "quien": "victoria",
-     "texto": "Ellos son Ruth Jiménez, especialista en seguridad de la información; Enma Escobar, experta en análisis de amenazas; José Herrera, ingeniero en ciberseguridad ofensiva; y María Yanez, consultora en protección de datos. ¡Un aplauso para ellos!",
+     "texto": "Alfredo, me acaban de llamar. ¿Qué necesito saber?",
      "audio": "audio/s2-1.mp3",
-     "start": 43.388,
-     "duration": 15.864,
+     "start": 119.524,
+     "duration": 6.672,
      "captions": [
       {
-       "start": 43.484,
-       "end": 46.469,
-       "text": "Ellos son Ruth Jiménez especialista en seguridad de la"
+       "start": 119.641,
+       "end": 124.477,
+       "text": "Alfredo me acaban de llamar Qué necesito"
       },
       {
-       "start": 46.36,
-       "end": 50.595,
-       "text": "información Enma Escobar experta en análisis de amenazas José"
-      },
-      {
-       "start": 50.486,
-       "end": 55.109,
-       "text": "Herrera ingeniero en ciberseguridad ofensiva y María Yanez consultora"
-      },
-      {
-       "start": 55.0,
-       "end": 58.525,
-       "text": "en protección de datos Un aplauso para ellos"
+       "start": 124.374,
+       "end": 125.161,
+       "text": "saber"
       }
      ]
     },
     {
      "id": "s2-2",
-     "quien": "yesy",
-     "texto": "Gracias, Victoria. Y prepárense, porque en los próximos minutos vamos a entender por qué la ciberseguridad ya no es solo un tema de técnicos: es parte de nuestra vida diaria. Vamos a ver qué amenazas existen hoy, cómo nos afectan y, sobre todo, qué podemos hacer para protegernos.",
+     "quien": "alfredo",
+     "texto": "Primero, ponerle nombre al enemigo: eso es vishing, una estafa por llamada. Los contenidos conceptuales son el «saber qué», el conocimiento declarativo. Pozo y Coll distinguen tres niveles. Los hechos, que se memorizan, como el número oficial de su banco. Los conceptos, que hay que comprender, como la diferencia entre una amenaza y una vulnerabilidad. Y los principios, las grandes ideas que sostienen una disciplina, como la defensa en profundidad: ninguna barrera es infalible.",
      "audio": "audio/s2-2.mp3",
-     "start": 59.752,
-     "duration": 18.096,
+     "start": 127.096,
+     "duration": 46.368,
      "captions": [
       {
-       "start": 59.849,
-       "end": 64.548,
-       "text": "Gracias Victoria Y prepárense porque en los próximos minutos"
+       "start": 127.215,
+       "end": 131.884,
+       "text": "Primero ponerle nombre al enemigo eso es vishing"
       },
       {
-       "start": 64.452,
-       "end": 66.88,
-       "text": "vamos a entender por qué la ciberseguridad ya no"
+       "start": 132.129,
+       "end": 137.164,
+       "text": "una estafa por llamada Los contenidos conceptuales"
       },
       {
-       "start": 66.773,
-       "end": 69.165,
-       "text": "es solo un tema de técnicos es parte de"
+       "start": 137.061,
+       "end": 141.522,
+       "text": "son el saber qué el conocimiento declarativo"
       },
       {
-       "start": 69.093,
-       "end": 72.724,
-       "text": "nuestra vida diaria Vamos a ver qué amenazas existen"
+       "start": 142.599,
+       "end": 147.094,
+       "text": "Pozo y Coll distinguen tres niveles Los"
       },
       {
-       "start": 72.627,
-       "end": 75.793,
-       "text": "hoy cómo nos afectan y sobre todo qué podemos"
+       "start": 146.992,
+       "end": 151.278,
+       "text": "hechos que se memorizan como el número oficial de"
       },
       {
-       "start": 75.673,
-       "end": 77.078,
-       "text": "hacer para protegernos"
+       "start": 151.176,
+       "end": 156.244,
+       "text": "su banco Los conceptos que hay que comprender"
+      },
+      {
+       "start": 156.471,
+       "end": 161.053,
+       "text": "como la diferencia entre una amenaza y una vulnerabilidad"
+      },
+      {
+       "start": 162.131,
+       "end": 166.452,
+       "text": "Y los principios las grandes ideas que sostienen una"
+      },
+      {
+       "start": 166.349,
+       "end": 171.296,
+       "text": "disciplina como la defensa en profundidad ninguna barrera"
+      },
+      {
+       "start": 171.193,
+       "end": 172.372,
+       "text": "es infalible"
       }
      ]
     },
     {
      "id": "s2-3",
-     "quien": "yesy",
-     "texto": "Además, al final responderemos las dudas más comunes del aula, así que tomen nota. Vamos a ver también casos reales y recomendaciones que puedes aplicar hoy mismo, sin necesidad de ser un experto.",
+     "quien": "ruth",
+     "texto": "Tengo una duda. Si me aprendo de memoria la definición de vishing, ¿ya estoy a salvo?",
      "audio": "audio/s2-3.mp3",
-     "start": 78.348,
-     "duration": 12.624,
+     "start": 174.364,
+     "duration": 8.472,
      "captions": [
       {
-       "start": 78.445,
-       "end": 81.589,
-       "text": "Además al final responderemos las dudas más comunes del"
+       "start": 174.478,
+       "end": 178.827,
+       "text": "Tengo una duda Si me aprendo de memoria la"
       },
       {
-       "start": 81.505,
-       "end": 85.28,
-       "text": "aula así que tomen nota Vamos a ver también"
+       "start": 178.707,
+       "end": 181.728,
+       "text": "definición de vishing ya estoy a salvo"
+      }
+     ]
+    },
+    {
+     "id": "s2-4",
+     "quien": "alfredo",
+     "texto": "Ojalá. Repetir no es comprender. Por eso Pozo propone tres fases: activar lo que el estudiante ya sabe, presentar el contenido de lo general a lo particular y consolidarlo con ejemplos. Y para evaluar, no le pido que recite: le presento un caso nuevo y le pregunto si es una estafa y por qué. Si reconoce el engaño aunque cambie de disfraz, comprendió.",
+     "audio": "audio/s2-4.mp3",
+     "start": 183.736,
+     "duration": 34.728,
+     "captions": [
+      {
+       "start": 183.855,
+       "end": 189.55,
+       "text": "Ojalá Repetir no es comprender Por"
       },
       {
-       "start": 85.16,
-       "end": 88.222,
-       "text": "casos reales y recomendaciones que puedes aplicar hoy mismo"
+       "start": 189.448,
+       "end": 193.543,
+       "text": "eso Pozo propone tres fases activar lo que el"
       },
       {
-       "start": 88.376,
-       "end": 90.199,
-       "text": "sin necesidad de ser un experto"
+       "start": 193.441,
+       "end": 198.109,
+       "text": "estudiante ya sabe presentar el contenido de lo general"
+      },
+      {
+       "start": 198.007,
+       "end": 202.918,
+       "text": "a lo particular y consolidarlo con ejemplos Y"
+      },
+      {
+       "start": 202.816,
+       "end": 207.172,
+       "text": "para evaluar no le pido que recite le presento"
+      },
+      {
+       "start": 207.069,
+       "end": 209.88,
+       "text": "un caso nuevo y le pregunto si es una"
+      },
+      {
+       "start": 209.778,
+       "end": 214.342,
+       "text": "estafa y por qué Si reconoce el engaño"
+      },
+      {
+       "start": 214.239,
+       "end": 217.38,
+       "text": "aunque cambie de disfraz comprendió"
+      }
+     ]
+    },
+    {
+     "id": "s2-5",
+     "quien": "victoria",
+     "texto": "O sea que ya sé que me están estafando. Pero sigo con el teléfono en la mano. ¿Y ahora qué hago?",
+     "audio": "audio/s2-5.mp3",
+     "start": 219.364,
+     "duration": 10.152,
+     "captions": [
+      {
+       "start": 219.481,
+       "end": 222.367,
+       "text": "O sea que ya sé que me están estafando"
+      },
+      {
+       "start": 223.414,
+       "end": 227.334,
+       "text": "Pero sigo con el teléfono en la mano Y"
+      },
+      {
+       "start": 227.231,
+       "end": 228.467,
+       "text": "ahora qué hago"
+      }
+     ]
+    },
+    {
+     "id": "s2-6",
+     "quien": "ruth",
+     "texto": "Ahí está el límite del contenido conceptual: puedo nombrar la amenaza y, aun así, no saber cómo reaccionar. En ciberseguridad, el concepto me permite reconocer el mecanismo; la decisión de actuar requiere algo más.",
+     "audio": "audio/s2-6.mp3",
+     "start": 230.416,
+     "duration": 17.76,
+     "captions": [
+      {
+       "start": 230.53,
+       "end": 234.833,
+       "text": "Ahí está el límite del contenido conceptual puedo nombrar"
+      },
+      {
+       "start": 234.713,
+       "end": 238.358,
+       "text": "la amenaza y aun así no saber cómo reaccionar"
+      },
+      {
+       "start": 239.486,
+       "end": 243.933,
+       "text": "En ciberseguridad el concepto me permite reconocer el mecanismo"
+      },
+      {
+       "start": 244.262,
+       "end": 246.994,
+       "text": "la decisión de actuar requiere algo más"
       }
      ]
     }
@@ -208,138 +402,178 @@
   },
   {
    "id": "s3",
-   "titulo": "¿Qué es la ciberseguridad?",
-   "fondo": "concepto",
+   "titulo": "Ronda 2 · Saber hacer",
+   "fondo": "abstract",
    "puntos": [
-    "Disponibilidad",
-    "Confidencialidad",
-    "Integridad"
+    "Colgar y verificar",
+    "No compartir códigos",
+    "Reportar el intento"
    ],
-   "start": 94.172,
-   "end": 165.812,
+   "start": 252.676,
+   "end": 366.64,
    "lineas": [
     {
      "id": "s3-1",
-     "quien": "ruth",
-     "texto": "Gracias, chicas. Empecemos por lo básico: ¿qué es la ciberseguridad? Es el conjunto de prácticas, herramientas y decisiones que tomamos para proteger la información y los sistemas que usamos todos los días. Piensen en su celular, su correo, sus redes sociales, incluso la computadora del aula. Todo eso guarda datos: fotos, mensajes, contraseñas, información de la escuela o del trabajo.",
+     "quien": "enma",
+     "texto": "Ahora actúa. Los contenidos procedimentales son el «saber hacer». Lobo (2025) los describe como acciones, técnicas y estrategias organizadas para lograr un objetivo. En este caso: colgar, no compartir el código, llamar al número oficial y reportar el intento.",
      "audio": "audio/s3-1.mp3",
-     "start": 94.172,
-     "duration": 24.72,
+     "start": 252.676,
+     "duration": 28.656,
      "captions": [
       {
-       "start": 94.269,
-       "end": 98.363,
-       "text": "Gracias chicas Empecemos por lo básico qué es la"
+       "start": 252.784,
+       "end": 257.429,
+       "text": "Ahora actúa Los contenidos procedimentales"
       },
       {
-       "start": 98.243,
-       "end": 102.747,
-       "text": "ciberseguridad Es el conjunto de prácticas herramientas y decisiones"
+       "start": 257.309,
+       "end": 263.379,
+       "text": "son el saber hacer Lobo 2025"
       },
       {
-       "start": 102.639,
-       "end": 105.293,
-       "text": "que tomamos para proteger la información y los sistemas"
+       "start": 263.659,
+       "end": 268.013,
+       "text": "los describe como acciones técnicas y estrategias"
       },
       {
-       "start": 105.173,
-       "end": 108.668,
-       "text": "que usamos todos los días Piensen en su celular"
+       "start": 267.893,
+       "end": 272.529,
+       "text": "organizadas para lograr un objetivo En este"
       },
       {
-       "start": 108.644,
-       "end": 111.851,
-       "text": "su correo sus redes sociales incluso la computadora del"
+       "start": 272.509,
+       "end": 277.229,
+       "text": "caso colgar no compartir el código llamar"
       },
       {
-       "start": 111.731,
-       "end": 116.103,
-       "text": "aula Todo eso guarda datos fotos mensajes contraseñas"
-      },
-      {
-       "start": 116.054,
-       "end": 118.072,
-       "text": "información de la escuela o del trabajo"
+       "start": 277.109,
+       "end": 280.163,
+       "text": "al número oficial y reportar el intento"
       }
      ]
     },
     {
      "id": "s3-2",
      "quien": "ruth",
-     "texto": "La ciberseguridad busca tres cosas. Primero, que la información esté disponible cuando la necesitamos. Segundo, que solo la vean las personas autorizadas. Y tercero, que nadie pueda modificarla sin permiso. A eso los expertos lo llaman disponibilidad, confidencialidad e integridad. Tres palabras que van a escuchar mucho de ahora en adelante.",
+     "texto": "Eso suena fácil. ¿No basta con que el docente lo explique en una diapositiva?",
      "audio": "audio/s3-2.mp3",
-     "start": 119.392,
-     "duration": 22.968,
+     "start": 282.232,
+     "duration": 7.848,
      "captions": [
       {
-       "start": 119.489,
-       "end": 123.83,
-       "text": "La ciberseguridad busca tres cosas Primero que la información"
+       "start": 282.346,
+       "end": 286.887,
+       "text": "Eso suena fácil No basta con que el docente"
       },
       {
-       "start": 123.71,
-       "end": 127.679,
-       "text": "esté disponible cuando la necesitamos Segundo que solo la"
-      },
-      {
-       "start": 127.559,
-       "end": 131.565,
-       "text": "vean las personas autorizadas Y tercero que nadie pueda"
-      },
-      {
-       "start": 131.445,
-       "end": 135.294,
-       "text": "modificarla sin permiso A eso los expertos lo llaman"
-      },
-      {
-       "start": 135.174,
-       "end": 139.527,
-       "text": "disponibilidad confidencialidad e integridad Tres palabras que"
-      },
-      {
-       "start": 139.408,
-       "end": 141.56,
-       "text": "van a escuchar mucho de ahora en adelante"
+       "start": 286.767,
+       "end": 288.939,
+       "text": "lo explique en una diapositiva"
       }
      ]
     },
     {
      "id": "s3-3",
-     "quien": "ruth",
-     "texto": "¿Y por qué debería importarnos? Porque hoy dependemos de la tecnología para estudiar, trabajar, pagar y comunicarnos. Un solo descuido puede exponer nuestra identidad, nuestro dinero o la información de toda una institución. La ciberseguridad no es un lujo de empresas grandes: es una necesidad de todos los días.",
+     "quien": "enma",
+     "texto": "¿Aprendió usted a manejar con una diapositiva? A hacer se aprende haciendo: el docente demuestra, el estudiante practica con guía y después lo intenta solo. En ciberseguridad usamos un laboratorio virtual controlado, donde identifica riesgos, explora, analiza, propone medidas y documenta. Se evalúa observando cómo ejecuta, prueba y aplica el procedimiento (Malavé, 2020).",
      "audio": "audio/s3-3.mp3",
-     "start": 142.86,
-     "duration": 19.752,
+     "start": 290.98,
+     "duration": 37.272,
      "captions": [
       {
-       "start": 142.957,
-       "end": 146.73,
-       "text": "Y por qué debería importarnos Porque hoy dependemos de"
+       "start": 291.092,
+       "end": 295.583,
+       "text": "Aprendió usted a manejar con una diapositiva A"
       },
       {
-       "start": 146.611,
-       "end": 151.094,
-       "text": "la tecnología para estudiar trabajar pagar y comunicarnos Un"
+       "start": 295.463,
+       "end": 300.067,
+       "text": "hacer se aprende haciendo el docente demuestra el"
       },
       {
-       "start": 150.974,
-       "end": 154.448,
-       "text": "solo descuido puede exponer nuestra identidad nuestro dinero o"
+       "start": 299.963,
+       "end": 304.2,
+       "text": "estudiante practica con guía y después lo intenta solo"
       },
       {
-       "start": 154.328,
-       "end": 158.283,
-       "text": "la información de toda una institución La ciberseguridad no"
+       "start": 305.33,
+       "end": 309.9,
+       "text": "En ciberseguridad usamos un laboratorio virtual controlado"
       },
       {
-       "start": 158.163,
-       "end": 160.819,
-       "text": "es un lujo de empresas grandes es una necesidad"
+       "start": 310.213,
+       "end": 314.883,
+       "text": "donde identifica riesgos explora analiza"
       },
       {
-       "start": 160.699,
-       "end": 161.757,
-       "text": "de todos los días"
+       "start": 315.297,
+       "end": 319.667,
+       "text": "propone medidas y documenta Se evalúa"
+      },
+      {
+       "start": 319.547,
+       "end": 324.55,
+       "text": "observando cómo ejecuta prueba y aplica el procedimiento"
+      },
+      {
+       "start": 324.83,
+       "end": 327.133,
+       "text": "Malavé 2020"
+      }
+     ]
+    },
+    {
+     "id": "s3-4",
+     "quien": "victoria",
+     "texto": "Perfecto: ya sé qué pasa y qué hacer. Pero imaginen que un estudiante aprende tanto que ahora podría hacer esa llamada él mismo. ¿Quién lo detiene?",
+     "audio": "audio/s3-4.mp3",
+     "start": 329.152,
+     "duration": 14.184,
+     "captions": [
+      {
+       "start": 329.269,
+       "end": 334.072,
+       "text": "Perfecto ya sé qué pasa y qué hacer Pero"
+      },
+      {
+       "start": 333.969,
+       "end": 337.989,
+       "text": "imaginen que un estudiante aprende tanto que ahora podría"
+      },
+      {
+       "start": 337.885,
+       "end": 342.305,
+       "text": "hacer esa llamada él mismo Quién lo detiene"
+      }
+     ]
+    },
+    {
+     "id": "s3-5",
+     "quien": "ruth",
+     "texto": "En la práctica, el procedimiento se entrena hasta que la respuesta correcta sale sin pensar: colgar, verificar el número oficial, no compartir códigos y reportar. Y se evalúa viendo la ejecución, no repitiendo la teoría.",
+     "audio": "audio/s3-5.mp3",
+     "start": 344.236,
+     "duration": 17.904,
+     "captions": [
+      {
+       "start": 344.35,
+       "end": 347.499,
+       "text": "En la práctica el procedimiento se entrena hasta que"
+      },
+      {
+       "start": 347.379,
+       "end": 351.81,
+       "text": "la respuesta correcta sale sin pensar colgar verificar el"
+      },
+      {
+       "start": 351.69,
+       "end": 356.696,
+       "text": "número oficial no compartir códigos y reportar Y"
+      },
+      {
+       "start": 356.624,
+       "end": 361.007,
+       "text": "se evalúa viendo la ejecución no repitiendo la teoría"
       }
      ]
     }
@@ -347,153 +581,188 @@
   },
   {
    "id": "s4",
-   "titulo": "Phishing: la puerta de entrada",
-   "fondo": "phishing",
+   "titulo": "Ronda 3 · Saber ser",
+   "fondo": "abstract",
    "puntos": [
-    "Mensajes que urgen",
-    "Remitentes falsos",
-    "Enlaces trampa"
+    "Valores: orientan el juicio",
+    "Actitudes: predisposiciones",
+    "Normas: reglas de conducta"
    ],
-   "start": 165.812,
-   "end": 236.132,
+   "start": 366.64,
+   "end": 472.0,
    "lineas": [
     {
      "id": "s4-1",
-     "quien": "enma",
-     "texto": "Exacto, Ruth. Y la amenaza más común hoy en día tiene nombre: phishing, o su traducción, pesca de datos. Funciona así: alguien se hace pasar por una persona o una empresa de confianza para que tú mismo le entregues tus datos. Un correo que dice que tu cuenta será bloqueada, un mensaje de WhatsApp con un premio, una página idéntica a la de tu banco.",
+     "quien": "yesy",
+     "texto": "Lo detiene lo que valora. Los contenidos actitudinales abarcan valores, que orientan nuestro juicio; actitudes, que son predisposiciones relativamente estables; y normas, que son reglas de conducta (Zabala, 2000). Aquí hablamos de integridad, respeto a la privacidad y cumplimiento del protocolo.",
      "audio": "audio/s4-1.mp3",
-     "start": 165.812,
-     "duration": 22.896,
+     "start": 366.64,
+     "duration": 27.84,
      "captions": [
       {
-       "start": 165.909,
-       "end": 169.66,
-       "text": "Exacto Ruth Y la amenaza más común hoy en"
+       "start": 366.752,
+       "end": 372.01,
+       "text": "Lo detiene lo que valora Los contenidos actitudinales"
       },
       {
-       "start": 169.612,
-       "end": 173.186,
-       "text": "día tiene nombre phishing o su traducción pesca de"
+       "start": 371.907,
+       "end": 376.96,
+       "text": "abarcan valores que orientan nuestro juicio actitudes"
       },
       {
-       "start": 173.173,
-       "end": 176.926,
-       "text": "datos Funciona así alguien se hace pasar por una"
+       "start": 377.257,
+       "end": 381.777,
+       "text": "que son predisposiciones relativamente estables y normas"
       },
       {
-       "start": 176.878,
-       "end": 179.201,
-       "text": "persona o una empresa de confianza para que tú"
+       "start": 381.99,
+       "end": 387.577,
+       "text": "que son reglas de conducta Zabala 2000 Aquí"
       },
       {
-       "start": 179.105,
-       "end": 182.322,
-       "text": "mismo le entregues tus datos Un correo que dice"
+       "start": 387.49,
+       "end": 392.31,
+       "text": "hablamos de integridad respeto a la privacidad y cumplimiento"
       },
       {
-       "start": 182.261,
-       "end": 185.098,
-       "text": "que tu cuenta será bloqueada un mensaje de WhatsApp"
-      },
-      {
-       "start": 185.037,
-       "end": 187.372,
-       "text": "con un premio una página idéntica a la de"
-      },
-      {
-       "start": 187.324,
-       "end": 187.909,
-       "text": "tu banco"
+       "start": 392.273,
+       "end": 393.343,
+       "text": "del protocolo"
       }
      ]
     },
     {
      "id": "s4-2",
-     "quien": "enma",
-     "texto": "Las cifras son alarmantes: se envían miles de millones de correos de phishing cada año, y una gran parte de los ataques exitosos empiezan con un simple clic. Los atacantes ya no necesitan romper un sistema a la fuerza; les basta con convencer a una persona. Por eso decimos que el eslabón más débil casi siempre es humano.",
+     "quien": "ruth",
+     "texto": "Con todo respeto, ¿los valores no se traen de casa?",
      "audio": "audio/s4-2.mp3",
-     "start": 189.208,
-     "duration": 19.968,
+     "start": 395.38,
+     "duration": 5.376,
      "captions": [
       {
-       "start": 189.305,
-       "end": 192.628,
-       "text": "Las cifras son alarmantes se envían miles de millones"
+       "start": 395.494,
+       "end": 399.172,
+       "text": "Con todo respeto los valores no se traen de"
       },
       {
-       "start": 192.543,
-       "end": 195.247,
-       "text": "de correos de phishing cada año y una gran"
-      },
-      {
-       "start": 195.139,
-       "end": 197.89,
-       "text": "parte de los ataques exitosos empiezan con un simple"
-      },
-      {
-       "start": 197.842,
-       "end": 201.569,
-       "text": "clic Los atacantes ya no necesitan romper un sistema"
-      },
-      {
-       "start": 201.448,
-       "end": 203.974,
-       "text": "a la fuerza les basta con convencer a una"
-      },
-      {
-       "start": 203.925,
-       "end": 207.248,
-       "text": "persona Por eso decimos que el eslabón más débil"
-      },
-      {
-       "start": 207.187,
-       "end": 208.367,
-       "text": "casi siempre es humano"
+       "start": 399.068,
+       "end": 399.604,
+       "text": "casa"
       }
      ]
     },
     {
      "id": "s4-3",
-     "quien": "enma",
-     "texto": "¿Cómo reconocerlo? Desconfía de la urgencia: actúa ahora o pierdes tu cuenta. Revisa la dirección del remitente, no solo el nombre que aparece. Pasa el cursor sobre los enlaces antes de hacer clic. Y nunca, nunca entregues contraseñas ni códigos de verificación por mensaje. Ningún banco ni ninguna empresa seria te los va a pedir por chat.",
+     "quien": "yesy",
+     "texto": "Se traen, y también se siguen aprendiendo. Pero no con sermones. Usamos dilemas morales, juego de roles, debates y casos. Por ejemplo: en una práctica usted encuentra datos personales sin proteger. Nadie lo está viendo. ¿Los copia o lo reporta?",
      "audio": "audio/s4-3.mp3",
-     "start": 209.676,
-     "duration": 23.256,
+     "start": 401.656,
+     "duration": 27.6,
      "captions": [
       {
-       "start": 209.773,
-       "end": 214.109,
-       "text": "Cómo reconocerlo Desconfía de la urgencia actúa ahora"
+       "start": 401.773,
+       "end": 406.826,
+       "text": "Se traen y también se siguen aprendiendo Pero"
       },
       {
-       "start": 214.025,
-       "end": 217.862,
-       "text": "o pierdes tu cuenta Revisa la dirección del remitente"
+       "start": 406.756,
+       "end": 411.476,
+       "text": "no con sermones Usamos dilemas morales"
       },
       {
-       "start": 218.004,
-       "end": 221.151,
-       "text": "no solo el nombre que aparece Pasa el cursor"
+       "start": 411.656,
+       "end": 416.426,
+       "text": "juego de roles debates y casos Por"
       },
       {
-       "start": 221.054,
-       "end": 224.499,
-       "text": "sobre los enlaces antes de hacer clic Y nunca"
+       "start": 416.306,
+       "end": 421.143,
+       "text": "ejemplo en una práctica usted encuentra datos personales"
       },
       {
-       "start": 224.641,
-       "end": 228.204,
-       "text": "nunca entregues contraseñas ni códigos de verificación por mensaje"
+       "start": 421.023,
+       "end": 426.543,
+       "text": "sin proteger Nadie lo está viendo Los"
       },
       {
-       "start": 228.966,
-       "end": 231.35,
-       "text": "Ningún banco ni ninguna empresa seria te los va"
+       "start": 426.473,
+       "end": 428.093,
+       "text": "copia o lo reporta"
+      }
+     ]
+    },
+    {
+     "id": "s4-4",
+     "quien": "ruth",
+     "texto": "Lo reporto.",
+     "audio": "audio/s4-4.mp3",
+     "start": 430.156,
+     "duration": 2.352,
+     "captions": [
+      {
+       "start": 430.27,
+       "end": 431.352,
+       "text": "Lo reporto"
+      }
+     ]
+    },
+    {
+     "id": "s4-5",
+     "quien": "yesy",
+     "texto": "Muy bien dicho. Ahora falta verlo en la conducta. Las actitudes no se observan directamente: se infieren de lo que la persona dice y hace. Por eso usamos listas de cotejo, registro anecdótico, escalas Likert, portafolios y autoevaluación.",
+     "audio": "audio/s4-5.mp3",
+     "start": 433.408,
+     "duration": 23.736,
+     "captions": [
+      {
+       "start": 433.525,
+       "end": 438.611,
+       "text": "Muy bien dicho Ahora falta verlo en la conducta"
       },
       {
-       "start": 231.23,
-       "end": 232.16,
-       "text": "a pedir por chat"
+       "start": 439.791,
+       "end": 444.195,
+       "text": "Las actitudes no se observan directamente se infieren de"
+      },
+      {
+       "start": 444.125,
+       "end": 448.111,
+       "text": "lo que la persona dice y hace Por eso"
+      },
+      {
+       "start": 447.991,
+       "end": 452.895,
+       "text": "usamos listas de cotejo registro anecdótico escalas"
+      },
+      {
+       "start": 452.808,
+       "end": 456.078,
+       "text": "Likert portafolios y autoevaluación"
+      }
+     ]
+    },
+    {
+     "id": "s4-6",
+     "quien": "victoria",
+     "texto": "Entonces sé qué es, sé qué hacer y quiero hacer lo correcto. ¿Por qué me siguen temblando las manos?",
+     "audio": "audio/s4-6.mp3",
+     "start": 458.044,
+     "duration": 9.456,
+     "captions": [
+      {
+       "start": 458.161,
+       "end": 461.447,
+       "text": "Entonces sé qué es sé qué hacer y quiero"
+      },
+      {
+       "start": 461.344,
+       "end": 465.797,
+       "text": "hacer lo correcto Por qué me siguen temblando las"
+      },
+      {
+       "start": 465.694,
+       "end": 466.481,
+       "text": "manos"
       }
      ]
     }
@@ -501,138 +770,198 @@
   },
   {
    "id": "s5",
-   "titulo": "Ransomware y malware",
-   "fondo": "ransomware",
+   "titulo": "Ronda 4 · Sentir y convivir",
+   "fondo": "abstract",
    "puntos": [
-    "Archivos cifrados",
-    "Rescate económico",
-    "Copias de seguridad"
+    "Reconocer emociones",
+    "Regular el miedo",
+    "Pedir ayuda sin vergüenza"
    ],
-   "start": 236.132,
-   "end": 301.388,
+   "start": 472.0,
+   "end": 584.176,
    "lineas": [
     {
      "id": "s5-1",
-     "quien": "jose",
-     "texto": "Y si el phishing es la puerta de entrada, el ransomware es la bomba que explota dentro. El ransomware es un tipo de malware que cifra tus archivos y te pide un rescate para devolverlos. Imaginen llegar a clase y encontrar todos los trabajos bloqueados con un mensaje: paga o los pierdes para siempre.",
+     "quien": "maria",
+     "texto": "Porque el estafador no atacó su memoria: atacó su miedo. Los contenidos socioafectivos se relacionan con reconocer y regular las emociones, sentir empatía y convivir. Bisquerra (2009) los trabaja desde la educación emocional. Lo actitudinal pregunta qué considero correcto. Lo socioafectivo pregunta qué estoy sintiendo y cómo lo manejo.",
      "audio": "audio/s5-1.mp3",
-     "start": 236.132,
-     "duration": 18.552,
+     "start": 472.0,
+     "duration": 30.96,
      "captions": [
       {
-       "start": 236.229,
-       "end": 238.345,
-       "text": "Y si el phishing es la puerta de entrada"
+       "start": 472.117,
+       "end": 476.02,
+       "text": "Porque el estafador no atacó su memoria atacó su"
       },
       {
-       "start": 238.477,
-       "end": 241.962,
-       "text": "el ransomware es la bomba que explota dentro El"
+       "start": 475.933,
+       "end": 480.603,
+       "text": "miedo Los contenidos socioafectivos se relacionan"
       },
       {
-       "start": 241.854,
-       "end": 244.21,
-       "text": "ransomware es un tipo de malware que cifra tus"
+       "start": 480.483,
+       "end": 484.87,
+       "text": "con reconocer y regular las emociones sentir empatía y"
       },
       {
-       "start": 244.102,
-       "end": 248.334,
-       "text": "archivos y te pide un rescate para devolverlos Imaginen"
+       "start": 484.833,
+       "end": 489.482,
+       "text": "convivir Bisquerra 2009 los"
       },
       {
-       "start": 248.226,
-       "end": 251.195,
-       "text": "llegar a clase y encontrar todos los trabajos bloqueados"
+       "start": 489.429,
+       "end": 494.237,
+       "text": "trabaja desde la educación emocional Lo actitudinal"
       },
       {
-       "start": 251.087,
-       "end": 253.972,
-       "text": "con un mensaje paga o los pierdes para siempre"
+       "start": 494.217,
+       "end": 498.753,
+       "text": "pregunta qué considero correcto Lo socioafectivo"
+      },
+      {
+       "start": 498.733,
+       "end": 501.92,
+       "text": "pregunta qué estoy sintiendo y cómo lo manejo"
       }
      ]
     },
     {
      "id": "s5-2",
-     "quien": "jose",
-     "texto": "Esto no es ciencia ficción. Hospitales, escuelas, bancos y empresas han tenido que detener sus operaciones por ataques de ransomware. En algunos casos pagaron millones y aun así no recuperaron sus datos. Y cada vez es más común que los atacantes también amenacen con publicar la información robada.",
+     "quien": "maria",
+     "texto": "Hagamos la prueba. Respiren una vez, lentamente. Esa pausa puede ser la diferencia entre dictar el código y colgar.",
      "audio": "audio/s5-2.mp3",
-     "start": 255.184,
-     "duration": 19.824,
+     "start": 503.86,
+     "duration": 11.952,
      "captions": [
       {
-       "start": 255.281,
-       "end": 259.993,
-       "text": "Esto no es ciencia ficción Hospitales escuelas bancos"
+       "start": 503.977,
+       "end": 509.063,
+       "text": "Hagamos la prueba Respiren una vez lentamente"
       },
       {
-       "start": 259.885,
-       "end": 262.685,
-       "text": "y empresas han tenido que detener sus operaciones por"
+       "start": 510.127,
+       "end": 513.463,
+       "text": "Esa pausa puede ser la diferencia entre dictar el"
       },
       {
-       "start": 262.578,
-       "end": 266.665,
-       "text": "ataques de ransomware En algunos casos pagaron millones y"
-      },
-      {
-       "start": 266.557,
-       "end": 270.067,
-       "text": "aun así no recuperaron sus datos Y cada vez"
-      },
-      {
-       "start": 269.959,
-       "end": 272.639,
-       "text": "es más común que los atacantes también amenacen con"
-      },
-      {
-       "start": 272.532,
-       "end": 274.287,
-       "text": "publicar la información robada"
+       "start": 513.427,
+       "end": 514.763,
+       "text": "código y colgar"
       }
      ]
     },
     {
      "id": "s5-3",
-     "quien": "jose",
-     "texto": "La buena noticia es que hay defensas muy concretas: mantener el sistema actualizado, usar antivirus, hacer copias de seguridad en un disco externo o en la nube, y no abrir archivos adjuntos sospechosos. Una copia de seguridad bien hecha es la mejor póliza de seguro digital que existe. Si te atacan, no pierdes todo: restauras y sigues adelante.",
+     "quien": "ruth",
+     "texto": "¿Y si alguien ya cayó? Seguro le da pena contarlo.",
      "audio": "audio/s5-3.mp3",
-     "start": 275.508,
-     "duration": 22.68,
+     "start": 516.712,
+     "duration": 6.216,
      "captions": [
       {
-       "start": 275.605,
-       "end": 278.383,
-       "text": "La buena noticia es que hay defensas muy concretas"
+       "start": 516.826,
+       "end": 521.063,
+       "text": "Y si alguien ya cayó Seguro le da pena"
       },
       {
-       "start": 278.515,
-       "end": 282.484,
-       "text": "mantener el sistema actualizado usar antivirus hacer copias de"
+       "start": 520.943,
+       "end": 521.752,
+       "text": "contarlo"
+      }
+     ]
+    },
+    {
+     "id": "s5-4",
+     "quien": "maria",
+     "texto": "Ahí está lo más importante. Si nos burlamos, la persona calla y el daño puede crecer. Trabajamos con simulaciones, círculos de reflexión y análisis de casos, para que pedir ayuda sea seguro. La evaluación es formativa: diario reflexivo, autoevaluación y conversación después del simulacro. No se califica a nadie por sentir miedo.",
+     "audio": "audio/s5-4.mp3",
+     "start": 523.828,
+     "duration": 31.368,
+     "captions": [
+      {
+       "start": 523.945,
+       "end": 528.665,
+       "text": "Ahí está lo más importante Si nos burlamos"
       },
       {
-       "start": 282.376,
-       "end": 284.877,
-       "text": "seguridad en un disco externo o en la nube"
+       "start": 528.945,
+       "end": 533.915,
+       "text": "la persona calla y el daño puede crecer Trabajamos"
       },
       {
-       "start": 285.021,
-       "end": 289.097,
-       "text": "y no abrir archivos adjuntos sospechosos Una copia de"
+       "start": 533.845,
+       "end": 538.548,
+       "text": "con simulaciones círculos de reflexión y análisis de casos"
       },
       {
-       "start": 288.989,
-       "end": 291.623,
-       "text": "seguridad bien hecha es la mejor póliza de seguro"
+       "start": 538.861,
+       "end": 543.331,
+       "text": "para que pedir ayuda sea seguro La evaluación"
       },
       {
-       "start": 291.514,
-       "end": 295.603,
-       "text": "digital que existe Si te atacan no pierdes todo"
+       "start": 543.228,
+       "end": 548.348,
+       "text": "es formativa diario reflexivo autoevaluación y conversación"
       },
       {
-       "start": 295.735,
-       "end": 297.467,
-       "text": "restauras y sigues adelante"
+       "start": 548.278,
+       "end": 552.881,
+       "text": "después del simulacro No se califica a nadie"
+      },
+      {
+       "start": 552.878,
+       "end": 554.131,
+       "text": "por sentir miedo"
+      }
+     ]
+    },
+    {
+     "id": "s5-5",
+     "quien": "ruth",
+     "texto": "En ciberseguridad lo vemos así: el concepto me ayuda a nombrar la amenaza; el procedimiento me dice qué hacer; la actitud me impide usar lo aprendido para dañar; y lo socioafectivo me permite pedir ayuda sin vergüenza.",
+     "audio": "audio/s5-5.mp3",
+     "start": 556.096,
+     "duration": 16.656,
+     "captions": [
+      {
+       "start": 556.21,
+       "end": 560.369,
+       "text": "En ciberseguridad lo vemos así el concepto me ayuda"
+      },
+      {
+       "start": 560.249,
+       "end": 563.75,
+       "text": "a nombrar la amenaza el procedimiento me dice qué"
+      },
+      {
+       "start": 563.63,
+       "end": 567.211,
+       "text": "hacer la actitud me impide usar lo aprendido para"
+      },
+      {
+       "start": 567.091,
+       "end": 570.994,
+       "text": "dañar y lo socioafectivo me permite pedir ayuda sin"
+      },
+      {
+       "start": 570.874,
+       "end": 571.619,
+       "text": "vergüenza"
+      }
+     ]
+    },
+    {
+     "id": "s5-6",
+     "quien": "victoria",
+     "texto": "Entonces los cuatro contenidos no compiten: se necesitan.",
+     "audio": "audio/s5-6.mp3",
+     "start": 573.652,
+     "duration": 6.024,
+     "captions": [
+      {
+       "start": 573.769,
+       "end": 578.622,
+       "text": "Entonces los cuatro contenidos no compiten se necesitan"
       }
      ]
     }
@@ -640,138 +969,178 @@
   },
   {
    "id": "s6",
-   "titulo": "Contraseñas e ingeniería social",
-   "fondo": "passwords",
+   "titulo": "Preguntas del público",
+   "fondo": "aula",
    "puntos": [
-    "Contraseñas largas",
-    "Verificación en dos pasos",
-    "Gestor de contraseñas"
+    "¿Cuál dejar fuera?",
+    "Los cuatro se necesitan",
+    "Una rúbrica integral"
    ],
-   "start": 301.388,
-   "end": 368.684,
+   "start": 584.176,
+   "end": 652.588,
    "lineas": [
     {
      "id": "s6-1",
-     "quien": "maria",
-     "texto": "Y hablemos de las contraseñas, porque ahí cometemos errores todos los días. Uno dos tres cuatro cinco seis, la palabra contraseña, tu fecha de nacimiento o el nombre de tu mascota: son las más usadas y las más fáciles de adivinar. Un atacante puede probar millones de combinaciones por segundo.",
+     "quien": "ruth",
+     "texto": "Victoria, si solo tengo una hora de clase, ¿cuál de los cuatro puedo dejar fuera?",
      "audio": "audio/s6-1.mp3",
-     "start": 301.388,
-     "duration": 18.672,
+     "start": 584.176,
+     "duration": 7.512,
      "captions": [
       {
-       "start": 301.486,
-       "end": 304.841,
-       "text": "Y hablemos de las contraseñas porque ahí cometemos errores"
+       "start": 584.29,
+       "end": 588.609,
+       "text": "Victoria si solo tengo una hora de clase cuál"
       },
       {
-       "start": 304.732,
-       "end": 308.422,
-       "text": "todos los días Uno dos tres cuatro cinco seis"
-      },
-      {
-       "start": 308.398,
-       "end": 311.296,
-       "text": "la palabra contraseña tu fecha de nacimiento o el"
-      },
-      {
-       "start": 311.188,
-       "end": 313.808,
-       "text": "nombre de tu mascota son las más usadas y"
-      },
-      {
-       "start": 313.701,
-       "end": 317.38,
-       "text": "las más fáciles de adivinar Un atacante puede probar"
-      },
-      {
-       "start": 317.271,
-       "end": 319.351,
-       "text": "millones de combinaciones por segundo"
+       "start": 588.489,
+       "end": 590.532,
+       "text": "de los cuatro puedo dejar fuera"
       }
      ]
     },
     {
      "id": "s6-2",
-     "quien": "maria",
-     "texto": "¿Qué funciona? Una contraseña larga, con mayúsculas, minúsculas, números y símbolos; distinta para cada cuenta; y mejor aún, un gestor de contraseñas que las recuerde por ti. Y activen la verificación en dos pasos: aunque alguien robe tu contraseña, sin el segundo código no podrá entrar. Ese pequeño paso extra detiene muchísimos ataques.",
+     "quien": "victoria",
+     "texto": "Los cuatro expositores responden al mismo tiempo.",
      "audio": "audio/s6-2.mp3",
-     "start": 320.56,
-     "duration": 22.8,
+     "start": 592.588,
+     "duration": 4.824,
      "captions": [
       {
-       "start": 320.658,
-       "end": 325.607,
-       "text": "Qué funciona Una contraseña larga con mayúsculas minúsculas"
-      },
-      {
-       "start": 325.595,
-       "end": 329.043,
-       "text": "números y símbolos distinta para cada cuenta y mejor"
-      },
-      {
-       "start": 328.935,
-       "end": 331.602,
-       "text": "aún un gestor de contraseñas que las recuerde por"
-      },
-      {
-       "start": 331.494,
-       "end": 335.362,
-       "text": "ti Y activen la verificación en dos pasos aunque"
-      },
-      {
-       "start": 335.255,
-       "end": 338.138,
-       "text": "alguien robe tu contraseña sin el segundo código no"
-      },
-      {
-       "start": 338.03,
-       "end": 342.62,
-       "text": "podrá entrar Ese pequeño paso extra detiene muchísimos ataques"
+       "start": 592.705,
+       "end": 596.358,
+       "text": "Los cuatro expositores responden al mismo tiempo"
       }
      ]
     },
     {
      "id": "s6-3",
-     "quien": "maria",
-     "texto": "También está la ingeniería social: el atacante no hackea la computadora, hackea a la persona. Te llama, te escribe, se hace pasar por soporte técnico o por un familiar con problemas. La regla de oro es simple: verifica siempre por otro canal antes de dar información o dinero. Si te llaman de tu banco, cuelga y marca tú el número oficial.",
+     "quien": "todos",
+     "texto": "¡El mío no!",
      "audio": "audio/s6-3.mp3",
-     "start": 343.86,
-     "duration": 21.624,
+     "start": 598.312,
+     "duration": 1.872,
      "captions": [
       {
-       "start": 343.958,
-       "end": 347.045,
-       "text": "También está la ingeniería social el atacante no hackea"
+       "start": 598.414,
+       "end": 599.289,
+       "text": "El mío no"
+      }
+     ]
+    },
+    {
+     "id": "s6-4",
+     "quien": "alfredo",
+     "texto": "Sin conceptos, no reconoce la estafa.",
+     "audio": "audio/s6-4.mp3",
+     "start": 601.084,
+     "duration": 4.824,
+     "captions": [
+      {
+       "start": 601.203,
+       "end": 604.83,
+       "text": "Sin conceptos no reconoce la estafa"
+      }
+     ]
+    },
+    {
+     "id": "s6-5",
+     "quien": "enma",
+     "texto": "Sin procedimiento, la reconoce y no sabe qué hacer.",
+     "audio": "audio/s6-5.mp3",
+     "start": 606.808,
+     "duration": 5.52,
+     "captions": [
+      {
+       "start": 606.925,
+       "end": 611.228,
+       "text": "Sin procedimiento la reconoce y no sabe qué hacer"
+      }
+     ]
+    },
+    {
+     "id": "s6-6",
+     "quien": "yesy",
+     "texto": "Sin actitudes, puede usar lo aprendido para dañar.",
+     "audio": "audio/s6-6.mp3",
+     "start": 613.228,
+     "duration": 5.712,
+     "captions": [
+      {
+       "start": 613.345,
+       "end": 617.698,
+       "text": "Sin actitudes puede usar lo aprendido para dañar"
+      }
+     ]
+    },
+    {
+     "id": "s6-7",
+     "quien": "maria",
+     "texto": "Y sin manejo emocional, el miedo puede ganarle a todo lo anterior.",
+     "audio": "audio/s6-7.mp3",
+     "start": 619.84,
+     "duration": 6.336,
+     "captions": [
+      {
+       "start": 619.957,
+       "end": 623.86,
+       "text": "Y sin manejo emocional el miedo puede ganarle a"
       },
       {
-       "start": 346.938,
-       "end": 350.721,
-       "text": "la computadora hackea a la persona Te llama te"
+       "start": 623.89,
+       "end": 625.093,
+       "text": "todo lo anterior"
+      }
+     ]
+    },
+    {
+     "id": "s6-8",
+     "quien": "ruth",
+     "texto": "Entonces no necesito cuatro clases. Necesito una buena actividad, como esta llamada, y una rúbrica que mire las cuatro cosas: qué sabe, qué hace, qué valora y qué siente el estudiante.",
+     "audio": "audio/s6-8.mp3",
+     "start": 627.076,
+     "duration": 14.976,
+     "captions": [
+      {
+       "start": 627.19,
+       "end": 632.084,
+       "text": "Entonces no necesito cuatro clases Necesito"
       },
       {
-       "start": 350.613,
-       "end": 353.364,
-       "text": "escribe se hace pasar por soporte técnico o por"
+       "start": 631.964,
+       "end": 635.706,
+       "text": "una buena actividad como esta llamada y una rúbrica"
       },
       {
-       "start": 353.257,
-       "end": 356.584,
-       "text": "un familiar con problemas La regla de oro es"
+       "start": 635.586,
+       "end": 638.702,
+       "text": "que mire las cuatro cosas qué sabe qué hace"
       },
       {
-       "start": 356.477,
-       "end": 359.348,
-       "text": "simple verifica siempre por otro canal antes de dar"
+       "start": 638.631,
+       "end": 640.962,
+       "text": "qué valora y qué siente el estudiante"
+      }
+     ]
+    },
+    {
+     "id": "s6-9",
+     "quien": "victoria",
+     "texto": "Ruth, cuidado, que la vamos a subir a la mesa.",
+     "audio": "audio/s6-9.mp3",
+     "start": 642.952,
+     "duration": 5.136,
+     "captions": [
+      {
+       "start": 643.069,
+       "end": 646.489,
+       "text": "Ruth cuidado que la vamos a subir a la"
       },
       {
-       "start": 359.24,
-       "end": 362.725,
-       "text": "información o dinero Si te llaman de tu banco"
-      },
-      {
-       "start": 362.712,
-       "end": 364.743,
-       "text": "cuelga y marca tú el número oficial"
+       "start": 646.385,
+       "end": 647.039,
+       "text": "mesa"
       }
      ]
     }
@@ -779,641 +1148,114 @@
   },
   {
    "id": "s7",
-   "titulo": "El tamaño del problema",
-   "fondo": "datos",
+   "titulo": "Cierre: la llamada vuelve",
+   "fondo": "aula",
    "puntos": [
-    "Billones en pérdidas",
-    "Latinoamérica en la mira",
-    "Los jóvenes, blanco frecuente"
+    "Saber",
+    "Hacer",
+    "Valorar",
+    "Respirar"
    ],
-   "start": 368.684,
-   "end": 454.6,
+   "start": 652.588,
+   "end": 710.38,
    "lineas": [
     {
      "id": "s7-1",
-     "quien": "ruth",
-     "texto": "Para que dimensionen el problema, algunos datos. Cada día se detectan cientos de miles de nuevas muestras de malware. El costo global del cibercrimen se mide en billones de dólares al año. Y algo muy importante: las pequeñas y medianas empresas y las instituciones educativas son objetivos frecuentes, precisamente porque creen que a ellas no les va a pasar.",
+     "quien": "voz",
+     "texto": "Le habla el equipo de seguridad de su banco. Tiene cinco minutos.",
      "audio": "audio/s7-1.mp3",
-     "start": 368.684,
-     "duration": 21.648,
+     "start": 652.588,
+     "duration": 8.04,
      "captions": [
       {
-       "start": 368.781,
-       "end": 372.858,
-       "text": "Para que dimensionen el problema algunos datos Cada día"
+       "start": 652.7,
+       "end": 656.202,
+       "text": "Le habla el equipo de seguridad de su banco"
       },
       {
-       "start": 372.738,
-       "end": 375.239,
-       "text": "se detectan cientos de miles de nuevas muestras de"
-      },
-      {
-       "start": 375.119,
-       "end": 378.631,
-       "text": "malware El costo global del cibercrimen se mide en"
-      },
-      {
-       "start": 378.511,
-       "end": 381.95,
-       "text": "billones de dólares al año Y algo muy importante"
-      },
-      {
-       "start": 382.107,
-       "end": 385.33,
-       "text": "las pequeñas y medianas empresas y las instituciones educativas"
-      },
-      {
-       "start": 385.211,
-       "end": 388.663,
-       "text": "son objetivos frecuentes precisamente porque creen que a ellas"
-      },
-      {
-       "start": 388.543,
-       "end": 389.541,
-       "text": "no les va a pasar"
+       "start": 657.362,
+       "end": 659.468,
+       "text": "Tiene cinco minutos"
       }
      ]
     },
     {
      "id": "s7-2",
      "quien": "ruth",
-     "texto": "En América Latina, los ataques más reportados son el phishing, el fraude en línea y el robo de cuentas. Y los jóvenes somos un blanco especial: pasamos muchas horas conectados y compartimos más información de la que creemos. Cada foto, cada ubicación, cada dato personal es una pieza de un rompecabezas que alguien podría armar.",
+     "texto": "Ya sé lo que es. Sé lo que tengo que hacer. Sé lo que es correcto. Y sé que puedo respirar antes de responder.",
      "audio": "audio/s7-2.mp3",
-     "start": 390.832,
-     "duration": 19.728,
+     "start": 661.528,
+     "duration": 12.048,
      "captions": [
       {
-       "start": 390.929,
-       "end": 393.874,
-       "text": "En América Latina los ataques más reportados son el"
+       "start": 661.642,
+       "end": 665.093,
+       "text": "Ya sé lo que es Sé lo que tengo"
       },
       {
-       "start": 393.754,
-       "end": 396.182,
-       "text": "phishing el fraude en línea y el robo de"
+       "start": 664.974,
+       "end": 669.725,
+       "text": "que hacer Sé lo que es correcto Y"
       },
       {
-       "start": 396.062,
-       "end": 400.22,
-       "text": "cuentas Y los jóvenes somos un blanco especial pasamos"
-      },
-      {
-       "start": 400.1,
-       "end": 402.997,
-       "text": "muchas horas conectados y compartimos más información de la"
-      },
-      {
-       "start": 402.877,
-       "end": 407.06,
-       "text": "que creemos Cada foto cada ubicación cada dato personal"
-      },
-      {
-       "start": 406.976,
-       "end": 409.416,
-       "text": "es una pieza de un rompecabezas que alguien podría"
-      },
-      {
-       "start": 409.296,
-       "end": 409.753,
-       "text": "armar"
+       "start": 669.669,
+       "end": 672.449,
+       "text": "sé que puedo respirar antes de responder"
       }
      ]
     },
     {
      "id": "s7-3",
      "quien": "ruth",
-     "texto": "Pero no todo es negativo. La misma tecnología que usan los atacantes también nos protege: la autenticación biométrica, el cifrado de extremo a extremo, la inteligencia artificial que detecta comportamientos extraños. La diferencia está en cómo la usamos. La seguridad no es enemiga de la comodidad; puede y debe convivir con ella.",
+     "texto": "Me sobraron cuatro minutos y medio. La próxima vez que planifiquen una clase, pregúntense qué van a saber, hacer, valorar y manejar sus estudiantes. Gracias a nuestros expositores y a ustedes. Damos por cerrado el foro.",
      "audio": "audio/s7-3.mp3",
-     "start": 411.06,
-     "duration": 20.904,
+     "start": 674.476,
+     "duration": 20.472,
      "captions": [
       {
-       "start": 411.157,
-       "end": 414.762,
-       "text": "Pero no todo es negativo La misma tecnología que"
+       "start": 674.59,
+       "end": 679.259,
+       "text": "Me sobraron cuatro minutos y medio La próxima"
       },
       {
-       "start": 414.654,
-       "end": 418.428,
-       "text": "usan los atacantes también nos protege la autenticación biométrica"
+       "start": 679.139,
+       "end": 682.497,
+       "text": "vez que planifiquen una clase pregúntense qué van a"
       },
       {
-       "start": 418.416,
-       "end": 421.746,
-       "text": "el cifrado de extremo a extremo la inteligencia artificial"
+       "start": 682.377,
+       "end": 688.138,
+       "text": "saber hacer valorar y manejar sus estudiantes Gracias"
       },
       {
-       "start": 421.626,
-       "end": 425.82,
-       "text": "que detecta comportamientos extraños La diferencia está en cómo"
+       "start": 688.018,
+       "end": 692.433,
+       "text": "a nuestros expositores y a ustedes Damos"
       },
       {
-       "start": 425.701,
-       "end": 428.922,
-       "text": "la usamos La seguridad no es enemiga de la"
-      },
-      {
-       "start": 428.802,
-       "end": 431.145,
-       "text": "comodidad puede y debe convivir con ella"
+       "start": 692.313,
+       "end": 693.811,
+       "text": "por cerrado el foro"
       }
      ]
     },
     {
      "id": "s7-4",
-     "quien": "ruth",
-     "texto": "Y no piensen que exagero: los intentos de ataque se cuentan por millones cada día, y muchos ni siquiera son sofisticados. Un correo mal escrito, una contraseña débil o un programa sin actualizar pueden ser suficientes para abrir una brecha. La mayoría de los incidentes se evita con medidas sencillas y constantes.",
-     "audio": "audio/s7-4.mp3",
-     "start": 432.464,
-     "duration": 18.936,
-     "captions": [
-      {
-       "start": 432.561,
-       "end": 435.327,
-       "text": "Y no piensen que exagero los intentos de ataque"
-      },
-      {
-       "start": 435.207,
-       "end": 437.744,
-       "text": "se cuentan por millones cada día y muchos ni"
-      },
-      {
-       "start": 437.624,
-       "end": 442.205,
-       "text": "siquiera son sofisticados Un correo mal escrito una contraseña"
-      },
-      {
-       "start": 442.085,
-       "end": 445.019,
-       "text": "débil o un programa sin actualizar pueden ser suficientes"
-      },
-      {
-       "start": 444.899,
-       "end": 448.362,
-       "text": "para abrir una brecha La mayoría de los incidentes"
-      },
-      {
-       "start": 448.242,
-       "end": 450.587,
-       "text": "se evita con medidas sencillas y constantes"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "s8",
-   "titulo": "Cinco hábitos que te protegen",
-   "fondo": "practicas",
-   "puntos": [
-    "Actualiza",
-    "Contraseñas únicas",
-    "Desconfía",
-    "Respalda",
-    "Piensa antes de compartir"
-   ],
-   "start": 454.6,
-   "end": 512.508,
-   "lineas": [
-    {
-     "id": "s8-1",
-     "quien": "enma",
-     "texto": "Vamos a lo práctico. Cinco hábitos que pueden cambiar tu seguridad hoy mismo.",
-     "audio": "audio/s8-1.mp3",
-     "start": 454.6,
-     "duration": 5.664,
-     "captions": [
-      {
-       "start": 454.697,
-       "end": 458.181,
-       "text": "Vamos a lo práctico Cinco hábitos que pueden cambiar"
-      },
-      {
-       "start": 458.133,
-       "end": 459.446,
-       "text": "tu seguridad hoy mismo"
-      }
-     ]
-    },
-    {
-     "id": "s8-2",
-     "quien": "jose",
-     "texto": "Uno: actualiza todo. Sistema operativo, aplicaciones y navegador. Las actualizaciones cierran las puertas que los atacantes usan. Dos: usa contraseñas únicas y largas, con verificación en dos pasos.",
-     "audio": "audio/s8-2.mp3",
-     "start": 460.764,
-     "duration": 15.408,
-     "captions": [
-      {
-       "start": 460.861,
-       "end": 465.521,
-       "text": "Uno actualiza todo Sistema operativo aplicaciones"
-      },
-      {
-       "start": 465.413,
-       "end": 469.244,
-       "text": "y navegador Las actualizaciones cierran las puertas que los"
-      },
-      {
-       "start": 469.136,
-       "end": 473.508,
-       "text": "atacantes usan Dos usa contraseñas únicas y largas"
-      },
-      {
-       "start": 473.58,
-       "end": 475.454,
-       "text": "con verificación en dos pasos"
-      }
-     ]
-    },
-    {
-     "id": "s8-3",
-     "quien": "maria",
-     "texto": "Tres: desconfía de los enlaces y archivos que llegan por sorpresa, incluso si vienen de un conocido. Cuatro: haz copias de seguridad con regularidad y prueba que se puedan restaurar. Y cinco: piensa antes de compartir, porque tu información personal también es un activo.",
-     "audio": "audio/s8-3.mp3",
-     "start": 476.672,
-     "duration": 17.664,
-     "captions": [
-      {
-       "start": 476.77,
-       "end": 479.856,
-       "text": "Tres desconfía de los enlaces y archivos que llegan"
-      },
-      {
-       "start": 479.749,
-       "end": 483.939,
-       "text": "por sorpresa incluso si vienen de un conocido Cuatro"
-      },
-      {
-       "start": 483.963,
-       "end": 486.701,
-       "text": "haz copias de seguridad con regularidad y prueba que"
-      },
-      {
-       "start": 486.593,
-       "end": 490.737,
-       "text": "se puedan restaurar Y cinco piensa antes de compartir"
-      },
-      {
-       "start": 490.773,
-       "end": 493.607,
-       "text": "porque tu información personal también es un activo"
-      }
-     ]
-    },
-    {
-     "id": "s8-4",
-     "quien": "ruth",
-     "texto": "Y un sexto hábito de oro: si algo parece demasiado bueno para ser verdad, probablemente es una trampa. Nadie te regala un celular por responder una encuesta. Ante la duda, detente, verifica y consulta con alguien de confianza.",
-     "audio": "audio/s8-4.mp3",
-     "start": 494.836,
-     "duration": 14.472,
-     "captions": [
-      {
-       "start": 494.933,
-       "end": 497.433,
-       "text": "Y un sexto hábito de oro si algo parece"
-      },
-      {
-       "start": 497.312,
-       "end": 500.461,
-       "text": "demasiado bueno para ser verdad probablemente es una trampa"
-      },
-      {
-       "start": 501.276,
-       "end": 504.185,
-       "text": "Nadie te regala un celular por responder una encuesta"
-      },
-      {
-       "start": 505.013,
-       "end": 507.837,
-       "text": "Ante la duda detente verifica y consulta con alguien"
-      },
-      {
-       "start": 507.717,
-       "end": 508.462,
-       "text": "de confianza"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "s9",
-   "titulo": "Preguntas del aula",
-   "fondo": "preguntas",
-   "puntos": [
-    "¿Reutilizar contraseñas?",
-    "¿Qué hago si me hackean?"
-   ],
-   "start": 512.508,
-   "end": 599.496,
-   "lineas": [
-    {
-     "id": "s9-1",
-     "quien": "yesy",
-     "texto": "Profe, tengo una pregunta muy común entre mis compañeros: ¿usar la misma contraseña en varias cuentas es tan grave como dicen?",
-     "audio": "audio/s9-1.mp3",
-     "start": 512.508,
-     "duration": 7.752,
-     "captions": [
-      {
-       "start": 512.604,
-       "end": 515.908,
-       "text": "Profe tengo una pregunta muy común entre mis compañeros"
-      },
-      {
-       "start": 516.014,
-       "end": 518.521,
-       "text": "usar la misma contraseña en varias cuentas es tan"
-      },
-      {
-       "start": 518.425,
-       "end": 519.519,
-       "text": "grave como dicen"
-      }
-     ]
-    },
-    {
-     "id": "s9-2",
-     "quien": "maria",
-     "texto": "Sí, Yesy, y mucho. Si una página sufre una filtración, los atacantes prueban esa misma contraseña en tu correo, tus redes y hasta tu banco. Eso se llama credential stuffing. Una contraseña reutilizada es una llave maestra para todas tus puertas. Por eso insistimos tanto en contraseñas distintas.",
-     "audio": "audio/s9-2.mp3",
-     "start": 520.76,
-     "duration": 21.504,
-     "captions": [
-      {
-       "start": 520.858,
-       "end": 524.821,
-       "text": "Sí Yesy y mucho Si una página sufre una"
-      },
-      {
-       "start": 524.713,
-       "end": 528.101,
-       "text": "filtración los atacantes prueban esa misma contraseña en tu"
-      },
-      {
-       "start": 527.993,
-       "end": 531.705,
-       "text": "correo tus redes y hasta tu banco Eso se"
-      },
-      {
-       "start": 531.597,
-       "end": 536.102,
-       "text": "llama credential stuffing Una contraseña reutilizada es una llave"
-      },
-      {
-       "start": 535.994,
-       "end": 540.042,
-       "text": "maestra para todas tus puertas Por eso insistimos tanto"
-      },
-      {
-       "start": 539.935,
-       "end": 541.532,
-       "text": "en contraseñas distintas"
-      }
-     ]
-    },
-    {
-     "id": "s9-3",
-     "quien": "yesy",
-     "texto": "¿Y qué hacemos si ya caímos en un fraude o nos robaron la cuenta?",
-     "audio": "audio/s9-3.mp3",
-     "start": 542.764,
-     "duration": 4.224,
-     "captions": [
-      {
-       "start": 542.861,
-       "end": 544.986,
-       "text": "Y qué hacemos si ya caímos en un fraude"
-      },
-      {
-       "start": 544.901,
-       "end": 546.179,
-       "text": "o nos robaron la cuenta"
-      }
-     ]
-    },
-    {
-     "id": "s9-4",
-     "quien": "jose",
-     "texto": "Primero, no entres en pánico y no pagues nada. Cambia las contraseñas desde un dispositivo seguro, activa la verificación en dos pasos, avisa al banco o a la plataforma y reporta el incidente. Cuanto más rápido actúes, menos daño sufres. Y guarda evidencia: capturas de pantalla y mensajes. Eso ayuda muchísimo a recuperar la cuenta.",
-     "audio": "audio/s9-4.mp3",
-     "start": 547.488,
-     "duration": 23.376,
-     "captions": [
-      {
-       "start": 547.585,
-       "end": 550.554,
-       "text": "Primero no entres en pánico y no pagues nada"
-      },
-      {
-       "start": 551.262,
-       "end": 554.772,
-       "text": "Cambia las contraseñas desde un dispositivo seguro activa la"
-      },
-      {
-       "start": 554.664,
-       "end": 557.549,
-       "text": "verificación en dos pasos avisa al banco o a"
-      },
-      {
-       "start": 557.441,
-       "end": 561.312,
-       "text": "la plataforma y reporta el incidente Cuanto más rápido"
-      },
-      {
-       "start": 561.203,
-       "end": 565.747,
-       "text": "actúes menos daño sufres Y guarda evidencia capturas"
-      },
-      {
-       "start": 565.639,
-       "end": 569.617,
-       "text": "de pantalla y mensajes Eso ayuda muchísimo a recuperar"
-      },
-      {
-       "start": 569.509,
-       "end": 570.147,
-       "text": "la cuenta"
-      }
-     ]
-    },
-    {
-     "id": "s9-5",
-     "quien": "yesy",
-     "texto": "Última pregunta: ¿es seguro conectarse a un wifi público, como el del centro comercial o el del aeropuerto?",
-     "audio": "audio/s9-5.mp3",
-     "start": 571.364,
-     "duration": 6.792,
-     "captions": [
-      {
-       "start": 571.461,
-       "end": 574.801,
-       "text": "Última pregunta es seguro conectarse a un wifi público"
-      },
-      {
-       "start": 574.943,
-       "end": 577.357,
-       "text": "como el del centro comercial o el del aeropuerto"
-      }
-     ]
-    },
-    {
-     "id": "s9-6",
-     "quien": "jose",
-     "texto": "Con cuidado. Las redes abiertas pueden ser espiadas o falsificadas. Evita entrar a tu banco o escribir contraseñas en ellas. Si no tienes otra opción, usa una red privada virtual, una VPN de confianza, y mantén tus aplicaciones actualizadas.",
-     "audio": "audio/s9-6.mp3",
-     "start": 578.656,
-     "duration": 17.64,
-     "captions": [
-      {
-       "start": 578.753,
-       "end": 582.516,
-       "text": "Con cuidado Las redes abiertas pueden ser espiadas o"
-      },
-      {
-       "start": 582.408,
-       "end": 586.773,
-       "text": "falsificadas Evita entrar a tu banco o escribir contraseñas"
-      },
-      {
-       "start": 586.665,
-       "end": 590.2,
-       "text": "en ellas Si no tienes otra opción usa una"
-      },
-      {
-       "start": 590.093,
-       "end": 593.857,
-       "text": "red privada virtual una VPN de confianza y mantén"
-      },
-      {
-       "start": 593.748,
-       "end": 595.576,
-       "text": "tus aplicaciones actualizadas"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "s10",
-   "titulo": "Cierre",
-   "fondo": "cierre",
-   "puntos": [
-    "La seguridad es un hábito",
-    "Comparte este video",
-    "Navega seguro"
-   ],
-   "start": 599.496,
-   "end": 649.556,
-   "lineas": [
-    {
-     "id": "s10-1",
-     "quien": "ruth",
-     "texto": "Para cerrar: la ciberseguridad no es un producto que se compra una vez; es un hábito que se practica todos los días. No necesitas ser experto para protegerte: necesitas ser cuidadoso, curioso y desconfiado con lo que no esperas. Y recuerda: proteger tus datos es proteger tu futuro.",
-     "audio": "audio/s10-1.mp3",
-     "start": 599.496,
-     "duration": 17.76,
-     "captions": [
-      {
-       "start": 599.593,
-       "end": 602.464,
-       "text": "Para cerrar la ciberseguridad no es un producto que"
-      },
-      {
-       "start": 602.344,
-       "end": 604.397,
-       "text": "se compra una vez es un hábito que se"
-      },
-      {
-       "start": 604.277,
-       "end": 608.108,
-       "text": "practica todos los días No necesitas ser experto para"
-      },
-      {
-       "start": 607.988,
-       "end": 611.723,
-       "text": "protegerte necesitas ser cuidadoso curioso y desconfiado con lo"
-      },
-      {
-       "start": 611.604,
-       "end": 615.447,
-       "text": "que no esperas Y recuerda proteger tus datos es"
-      },
-      {
-       "start": 615.327,
-       "end": 616.444,
-       "text": "proteger tu futuro"
-      }
-     ]
-    },
-    {
-     "id": "s10-2",
      "quien": "victoria",
-     "texto": "Gracias, Ruth, Enma, José y María. Gracias, Yesy. Y gracias a ustedes por acompañarnos. Recuerden: en el mundo digital, la mejor defensa empieza por uno mismo. Si te llevas una sola idea de esta clase, que sea esta: verifica antes de confiar.",
-     "audio": "audio/s10-2.mp3",
-     "start": 617.756,
-     "duration": 19.44,
+     "texto": "Gracias, Ruth. Y gracias a quienes nos acompañaron. Nos vemos en la próxima clase.",
+     "audio": "audio/s7-4.mp3",
+     "start": 695.848,
+     "duration": 10.032,
      "captions": [
       {
-       "start": 617.852,
-       "end": 622.261,
-       "text": "Gracias Ruth Enma José y María Gracias"
+       "start": 695.965,
+       "end": 700.418,
+       "text": "Gracias Ruth Y gracias a quienes nos"
       },
       {
-       "start": 622.317,
-       "end": 627.152,
-       "text": "Yesy Y gracias a ustedes por acompañarnos Recuerden"
-      },
-      {
-       "start": 627.291,
-       "end": 630.087,
-       "text": "en el mundo digital la mejor defensa empieza por"
-      },
-      {
-       "start": 629.979,
-       "end": 633.057,
-       "text": "uno mismo Si te llevas una sola idea de"
-      },
-      {
-       "start": 632.949,
-       "end": 636.475,
-       "text": "esta clase que sea esta verifica antes de confiar"
-      }
-     ]
-    },
-    {
-     "id": "s10-3",
-     "quien": "yesy",
-     "texto": "Comparte este video con alguien que lo necesite. Nos vemos en la próxima clase.",
-     "audio": "audio/s10-3.mp3",
-     "start": 637.696,
-     "duration": 5.88,
-     "captions": [
-      {
-       "start": 637.793,
-       "end": 641.348,
-       "text": "Comparte este video con alguien que lo necesite Nos"
-      },
-      {
-       "start": 641.24,
-       "end": 642.763,
-       "text": "vemos en la próxima clase"
-      }
-     ]
-    },
-    {
-     "id": "s10-4",
-     "quien": "todos",
-     "texto": "¡Cuídate y navega seguro!",
-     "audio": "audio/s10-4.mp3",
-     "start": 644.076,
-     "duration": 2.28,
-     "captions": [
-      {
-       "start": 644.171,
-       "end": 645.677,
-       "text": "Cuídate y navega seguro"
+       "start": 700.315,
+       "end": 704.835,
+       "text": "acompañaron Nos vemos en la próxima clase"
       }
      ]
     }
@@ -1423,51 +1265,75 @@
  "personajes": {
   "victoria": {
    "nombre": "Victoria Alfaro",
-   "rol": "Estudiante y presentadora",
+   "rol": "Moderadora",
    "voz": "es-MX-DaliaNeural",
-   "rate": "+4%",
+   "rate": "-15%",
    "color": "#f59e0b",
-   "iniciales": "VA"
+   "iniciales": "VA",
+   "foto": "caricaturas/victoria.png"
   },
-  "yesy": {
-   "nombre": "Yesy Herrera",
-   "rol": "Estudiante y moderadora",
-   "voz": "es-AR-ElenaNeural",
-   "rate": "+3%",
-   "color": "#ec4899",
-   "iniciales": "YH"
-  },
-  "ruth": {
-   "nombre": "Ruth Jiménez",
-   "rol": "Experta en seguridad de la información",
-   "voz": "es-ES-ElviraNeural",
-   "rate": "+2%",
-   "color": "#6366f1",
-   "iniciales": "RJ"
+  "alfredo": {
+   "nombre": "Alfredo Herrera",
+   "rol": "Contenidos conceptuales",
+   "voz": "es-MX-JorgeNeural",
+   "rate": "-18%",
+   "color": "#0ea5e9",
+   "iniciales": "AH",
+   "foto": "caricaturas/alfredo.png"
   },
   "enma": {
    "nombre": "Enma Escobar",
-   "rol": "Experta en análisis de amenazas",
+   "rol": "Contenidos procedimentales",
    "voz": "es-CO-SalomeNeural",
-   "rate": "+3%",
+   "rate": "-15%",
    "color": "#10b981",
-   "iniciales": "EE"
+   "iniciales": "EE",
+   "foto": "caricaturas/enma.png"
   },
-  "jose": {
-   "nombre": "José Herrera",
-   "rol": "Ingeniero en ciberseguridad ofensiva",
-   "voz": "es-MX-JorgeNeural",
-   "rate": "+2%",
-   "color": "#0ea5e9",
-   "iniciales": "JH"
+  "yesy": {
+   "nombre": "Yesy Herrera",
+   "rol": "Contenidos actitudinales",
+   "voz": "es-AR-ElenaNeural",
+   "rate": "-15%",
+   "color": "#ec4899",
+   "iniciales": "YH",
+   "foto": "caricaturas/yesy.png"
   },
   "maria": {
-   "nombre": "María Yanez",
-   "rol": "Consultora en protección de datos",
-   "voz": "es-ES-XimenaNeural",
-   "rate": "+2%",
+   "nombre": "María Guzmán",
+   "rol": "Contenidos socioafectivos",
+   "voz": "es-CL-CatalinaNeural",
+   "rate": "-15%",
    "color": "#a855f7",
-   "iniciales": "MY"
+   "iniciales": "MG",
+   "foto": "caricaturas/maria.png"
+  },
+  "ruth": {
+   "nombre": "Ruth Jiménez",
+   "rol": "Docente invitada · Aplicación en Ciberseguridad",
+   "voz": "es-ES-ElviraNeural",
+   "rate": "-12%",
+   "color": "#6366f1",
+   "iniciales": "RJ",
+   "foto": "caricaturas/ruth.png"
+  },
+  "voz": {
+   "nombre": "Voz en off",
+   "rol": "Llamada fraudulenta",
+   "voz": "es-ES-AlvaroNeural",
+   "rate": "-22%",
+   "color": "#dc2626",
+   "iniciales": "VO",
+   "foto": null
+  },
+  "todos": {
+   "nombre": "Los cuatro expositores",
+   "rol": "Todos a la vez",
+   "voz": "es-MX-DaliaNeural",
+   "rate": "-12%",
+   "color": "#f59e0b",
+   "iniciales": "4X",
+   "foto": null
   }
  }
 }
